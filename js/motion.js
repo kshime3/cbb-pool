@@ -135,6 +135,7 @@
         const now = textOf(el);
         if (!now) return;
         if (all || lastScore[key] !== now) flip(el, now, all ? '' : lastScore[key] || '', gi * 60 + si * 30);
+        else flip(el, now, now, 0); // unchanged (e.g. a card was tapped open): same gold tiles, no flip
         lastScore[key] = now;
       });
     });
