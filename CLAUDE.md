@@ -22,6 +22,8 @@ College basketball salary-cap pool (2026-27, 18 entries × $25). The owner is no
 
 - Workflow reliability (Nov 25): GitHub's deploy-pages sometimes can't find the just-uploaded artifact ("No artifacts named github-pages", seen Nov 22 and 25), so the deploy is tried twice with a 30 s wait. GitHub also delays scheduled runs (Nov 24/25 ran ~9 h late), so there is a backup run at 14:47 UTC. "Save the new numbers" pulls with rebase before pushing. A re-run of an old run can't push (it starts from an old commit): use Run workflow instead.
 
+- Motion (owner's picks Nov 29): `js/motion.js` + "Motion" section of style.css. Cascade cards (0.7 s, 90 ms stagger), gold pill glides under the selected tab (small settle only: a big overshoot once landed on the wrong tab), gold split-flap text on #t-reg/#t-tour/#t-entries/#t-pot, .wb-who/.wb-val, .bar-val (from the previous game day's points), .g-score (on change). Flip text shrinks to fit its box (`data-fit`). Nothing moves sideways (sideways motion made phone browsers shift the fixed tab bar). Reduced-motion phones get none of it. Flipped elements keep their text in `data-sf-text` + a screen-reader span.
+
 ## Working rules (owner's standing rules)
 - **Before building anything, give the owner the plan and wait for a go-ahead.**
 - **Whenever images or styles are added or changed, offer three different options to choose from** (with a quick preview/description of each) before building.

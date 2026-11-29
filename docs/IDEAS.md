@@ -6,8 +6,8 @@
 3. **App icon / Add to Home Screen**
 4. ~~**Weekly badges** + group-chat link preview~~ ✅ done Nov 10 (gold LED chips + "This week" board; live top-3 preview image drawn each morning)
 
-## In preview
-- **Tab motion + airport-style flipping scores**: try it at `motion-preview.html` (not linked from the main page). Tabs: Slide / Cascade / Zoom. Flip: Classic / Gold / Board. Waiting for the owner's pick.
+## Done (Nov 29)
+- **Motion**: Cascade tab changes (0.7 s) with a gliding gold tab highlight, and Gold airport-style flaps on the scoreboard, This week board, chart points (flip from the previous game day) and Tonight's live scores. Preview page removed.
 
 ## Parked for later
 - **Team logos**: ESPN team data includes logo URLs; show them on Roster, Teams, Tourney and owner chips.
