@@ -97,13 +97,6 @@
   const textOf = (el) => el.dataset.sfText || el.textContent.trim();
   window.addEventListener('resize', () => $$('.sf-wrap[data-fit]').forEach(fit));
 
-  // previous game day's points, so the chart flips from yesterday to today
-  const prevPts = {};
-  fetch('data/standings.json?t=' + Date.now(), { cache: 'no-store' }).then((r) => r.json()).then((D) => {
-    const n = D.history ? D.history.days.length : 0;
-    if (n > 1) D.entries.forEach((e) => { prevPts[e.name] = String(D.history.pts[e.name][n - 2]); });
-  }).catch(() => {});
-
   function flipHeader() {
     let d = 0;
     ['#t-reg', '#t-tour', '#t-entries', '#t-pot'].forEach((s) => {
@@ -118,10 +111,7 @@
     if (!panel) return;
     let d = 0;
     $$('.wb-who, .wb-val', panel).forEach((el) => { el.dataset.fit = '1'; flip(el, textOf(el), '', (d++) * 50); });
-    $$('.bar-row', panel).forEach((row, i) => {
-      const val = $('.bar-val', row);
-      if (val) flip(val, textOf(val), prevPts[row.dataset.name] || '', 150 + i * 30);
-    });
+    // (the points chart stays in normal type: owner's call, Nov 30)
     if (name === 'tonight') flipScores(true);
     if (firstTime) flipHeader();
   }
