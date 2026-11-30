@@ -117,7 +117,7 @@
     const min = Math.min(0, ...rows.map((r) => r.regPts));
     const span = max - min || 1;
     // leave room at the right for the label (points · games left)
-    const SCALE = 60;
+    const SCALE = 54;
     const zero = (-min / span) * SCALE;
     $('chart').innerHTML = rows.map((r) => {
       const w = (Math.abs(r.regPts) / span) * SCALE;
@@ -127,7 +127,7 @@
       return `<button type="button" role="listitem" class="bar-row" data-name="${esc(r.name)}" aria-label="${esc(r.name)}: ${r.regPts} points${r.gamesLeft ? `, ${r.gamesLeft} games left` : ''}">
         <span class="bar-rank">${rankLabel(r.regRank, rankList)}</span>
         <span class="bar-name">${esc(r.name)}${r.badges && r.badges.length ? ` <span class="bar-bdg">${emojis(r)}</span>` : ''}</span>
-        <span class="bar-track"><span class="bar-zero" style="left:${zero}%"></span>${w ? `<span class="bar${neg ? ' neg' : ''}" style="left:${left}%;width:${w}%"></span>` : ''}<span class="bar-val" style="${lab}">${r.regPts}${r.gamesLeft ? `<span class="bar-left"> · ${r.gamesLeft} left</span>` : ''}</span></span>
+        <span class="bar-track"><span class="bar-zero" style="left:${zero}%"></span>${w ? `<span class="bar${neg ? ' neg' : ''}" style="left:${left}%;width:${w}%"></span>` : ''}<span class="bar-val" style="${lab}">${r.regPts}${r.gamesLeft ? `<span class="bar-left"> · ${r.gamesLeft} gm left</span>` : ''}</span></span>
       </button>`;
     }).join('');
   }
