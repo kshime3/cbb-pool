@@ -1,7 +1,7 @@
 {
  "title": "College Hoops Salary-Cap Pool",
  "season": "2026-27",
- "checkedAt": "2026-12-06T19:21:00.138Z",
+ "checkedAt": "2026-12-06T22:05:52.723Z",
  "entryFee": 25,
  "pot": {
   "total": 450,
@@ -16,7 +16,7 @@
  },
  "tournamentStarted": false,
  "projections": "ESPN Matchup Predictor (BPI)",
- "gamesPlayed": 418,
+ "gamesPlayed": 421,
  "entries": [
   {
    "name": "Rich K.",
@@ -32,17 +32,17 @@
     "Iowa State"
    ],
    "salary": 99,
-   "regPts": 67,
+   "regPts": 69,
    "tourPts": 0,
-   "gamesLeft": 134,
-   "projRegPts": 217.6,
+   "gamesLeft": 133,
+   "projRegPts": 217.7,
    "projRank": 7,
    "regRank": 11,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 0,
+   "gained": 2,
    "since": "2026-12-05",
    "badges": []
   },
@@ -62,9 +62,9 @@
    "salary": 101,
    "regPts": 64,
    "tourPts": 0,
-   "gamesLeft": 135,
-   "projRegPts": 208.3,
-   "projRank": 9,
+   "gamesLeft": 134,
+   "projRegPts": 209.8,
+   "projRank": 8,
    "regRank": 13,
    "tourRank": 1,
    "regPayout": 0,
@@ -93,11 +93,11 @@
    "gamesLeft": 136,
    "projRegPts": 157.7,
    "projRank": 17,
-   "regRank": 17,
+   "regRank": 18,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
+   "move": -1,
    "gained": 0,
    "since": "2026-12-05",
    "badges": []
@@ -120,7 +120,7 @@
    "tourPts": 0,
    "gamesLeft": 135,
    "projRegPts": 180.1,
-   "projRank": 13,
+   "projRank": 14,
    "regRank": 14,
    "tourRank": 1,
    "regPayout": 0,
@@ -202,17 +202,17 @@
     "McNeese"
    ],
    "salary": 101,
-   "regPts": 72,
+   "regPts": 74,
    "tourPts": 0,
-   "gamesLeft": 138,
-   "projRegPts": 243.4,
+   "gamesLeft": 137,
+   "projRegPts": 243.5,
    "projRank": 1,
-   "regRank": 8,
+   "regRank": 7,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
-   "gained": 0,
+   "move": 1,
+   "gained": 2,
    "since": "2026-12-05",
    "badges": []
   },
@@ -233,13 +233,13 @@
    "regPts": 73,
    "tourPts": 0,
    "gamesLeft": 134,
-   "projRegPts": 177.6,
+   "projRegPts": 177.7,
    "projRank": 15,
-   "regRank": 6,
+   "regRank": 8,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
+   "move": -2,
    "gained": 0,
    "since": "2026-12-05",
    "badges": []
@@ -263,16 +263,14 @@
    "gamesLeft": 134,
    "projRegPts": 219.8,
    "projRank": 5,
-   "regRank": 2,
+   "regRank": 3,
    "tourRank": 1,
-   "regPayout": 100,
+   "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
+   "move": -1,
    "gained": 0,
    "since": "2026-12-05",
-   "badges": [
-    "mover"
-   ]
+   "badges": []
   },
   {
    "name": "Matt C.",
@@ -293,11 +291,11 @@
    "gamesLeft": 135,
    "projRegPts": 204.8,
    "projRank": 10,
-   "regRank": 3,
+   "regRank": 4,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
+   "move": -1,
    "gained": 0,
    "since": "2026-12-05",
    "badges": []
@@ -316,17 +314,17 @@
     "Purdue"
    ],
    "salary": 92,
-   "regPts": 54,
+   "regPts": 56,
    "tourPts": 0,
-   "gamesLeft": 137,
-   "projRegPts": 179.8,
-   "projRank": 14,
+   "gamesLeft": 136,
+   "projRegPts": 181.2,
+   "projRank": 13,
    "regRank": 17,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 0,
+   "gained": 2,
    "since": "2026-12-05",
    "badges": []
   },
@@ -344,19 +342,20 @@
     "North Carolina"
    ],
    "salary": 97,
-   "regPts": 73,
+   "regPts": 75,
    "tourPts": 0,
-   "gamesLeft": 137,
-   "projRegPts": 198.4,
+   "gamesLeft": 136,
+   "projRegPts": 198.5,
    "projRank": 11,
    "regRank": 6,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 0,
+   "gained": 2,
    "since": "2026-12-05",
    "badges": [
+    "hot",
     "mover"
    ]
   },
@@ -378,12 +377,12 @@
    "tourPts": 0,
    "gamesLeft": 136,
    "projRegPts": 209.4,
-   "projRank": 8,
-   "regRank": 8,
+   "projRank": 9,
+   "regRank": 9,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
+   "move": -1,
    "gained": 0,
    "since": "2026-12-05",
    "badges": []
@@ -399,22 +398,23 @@
     "High Point"
    ],
    "dropped": [
-    "Saint Louis"
+    "McNeese"
    ],
    "salary": 99,
-   "regPts": 69,
+   "regPts": 71,
    "tourPts": 0,
-   "gamesLeft": 136,
-   "projRegPts": 230.1,
+   "gamesLeft": 134,
+   "projRegPts": 231.7,
    "projRank": 4,
    "regRank": 10,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 0,
+   "gained": 2,
    "since": "2026-12-05",
    "badges": [
+    "hot",
     "mover"
    ]
   },
@@ -432,17 +432,17 @@
     "Gonzaga"
    ],
    "salary": 100,
-   "regPts": 80,
+   "regPts": 82,
    "tourPts": 0,
-   "gamesLeft": 133,
-   "projRegPts": 239.7,
+   "gamesLeft": 132,
+   "projRegPts": 239.8,
    "projRank": 2,
    "regRank": 1,
    "tourRank": 1,
    "regPayout": 200,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 0,
+   "gained": 2,
    "since": "2026-12-05",
    "badges": [
     "leader"
@@ -462,17 +462,17 @@
     "Clemson"
    ],
    "salary": 101,
-   "regPts": 74,
+   "regPts": 76,
    "tourPts": 0,
-   "gamesLeft": 133,
-   "projRegPts": 189.8,
+   "gamesLeft": 131,
+   "projRegPts": 190,
    "projRank": 12,
    "regRank": 5,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 0,
+   "gained": 2,
    "since": "2026-12-05",
    "badges": []
   },
@@ -490,17 +490,17 @@
     "UConn"
    ],
    "salary": 100,
-   "regPts": 77,
+   "regPts": 79,
    "tourPts": 0,
-   "gamesLeft": 138,
+   "gamesLeft": 137,
    "projRegPts": 238.5,
    "projRank": 3,
-   "regRank": 3,
+   "regRank": 2,
    "tourRank": 1,
-   "regPayout": 0,
+   "regPayout": 100,
    "tourPayout": 8.33,
-   "move": 0,
-   "gained": 0,
+   "move": 1,
+   "gained": 2,
    "since": "2026-12-05",
    "badges": []
   },
@@ -518,17 +518,17 @@
     "Oklahoma"
    ],
    "salary": 101,
-   "regPts": 65,
+   "regPts": 67,
    "tourPts": 0,
-   "gamesLeft": 136,
-   "projRegPts": 217.8,
+   "gamesLeft": 135,
+   "projRegPts": 217.9,
    "projRank": 6,
    "regRank": 12,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 0,
+   "gained": 2,
    "since": "2026-12-05",
    "badges": []
   }
@@ -642,7 +642,7 @@
    "gamesLeft": 24,
    "projW": 24.4,
    "projL": 7.6,
-   "projPts": 41.3,
+   "projPts": 41.2,
    "owners": 2,
    "ptsPerDollar": 0.16
   },
@@ -754,7 +754,7 @@
    "gamesLeft": 21,
    "projW": 23.4,
    "projL": 7.6,
-   "projPts": 39.1,
+   "projPts": 39.2,
    "owners": 2,
    "ptsPerDollar": 0.57
   },
@@ -1323,9 +1323,9 @@
    "conf": "A10",
    "salary": 2,
    "espnId": 139,
-   "w": 5,
+   "w": 6,
    "l": 4,
-   "regPts": 6,
+   "regPts": 8,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -1335,16 +1335,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-06T19:00Z",
-    "opp": "SE Missouri",
+    "date": "2026-12-12T23:30Z",
+    "opp": "DePaul",
     "home": true
    },
-   "gamesLeft": 23,
-   "projW": 22.8,
-   "projL": 9.2,
-   "projPts": 36.5,
+   "gamesLeft": 22,
+   "projW": 23.3,
+   "projL": 8.7,
+   "projPts": 38,
    "owners": 3,
-   "ptsPerDollar": 3
+   "ptsPerDollar": 4
   },
   {
    "name": "Grand Canyon",
@@ -1631,9 +1631,9 @@
    "conf": "BSth",
    "salary": 1,
    "espnId": 2272,
-   "w": 10,
+   "w": 11,
    "l": 0,
-   "regPts": 20,
+   "regPts": 22,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -1643,16 +1643,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-06T19:00Z",
-    "opp": "Will Peace",
+    "date": "2026-12-12T18:00Z",
+    "opp": "Miami OH",
     "home": true
    },
-   "gamesLeft": 22,
+   "gamesLeft": 21,
    "projW": 30.1,
    "projL": 1.9,
-   "projPts": 58.2,
+   "projPts": 58.3,
    "owners": 8,
-   "ptsPerDollar": 20
+   "ptsPerDollar": 22
   },
   {
    "name": "McNeese",
@@ -1715,9 +1715,9 @@
    "conf": "ACC",
    "salary": 1,
    "espnId": 228,
-   "w": 4,
+   "w": 5,
    "l": 5,
-   "regPts": 3,
+   "regPts": 5,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -1727,16 +1727,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-06T18:00Z",
-    "opp": "Le Moyne",
-    "home": true
+    "date": "2026-12-12T21:30Z",
+    "opp": "TCU",
+    "home": false
    },
-   "gamesLeft": 23,
-   "projW": 13.6,
-   "projL": 18.4,
-   "projPts": 8.7,
+   "gamesLeft": 22,
+   "projW": 14.1,
+   "projL": 17.9,
+   "projPts": 10.2,
    "owners": 1,
-   "ptsPerDollar": 3
+   "ptsPerDollar": 5
   },
   {
    "name": "Providence",
@@ -1871,7 +1871,7 @@
     65,
     67,
     67,
-    67
+    69
    ],
    "Matt W.": [
     0,
@@ -2099,7 +2099,7 @@
     62,
     68,
     72,
-    72
+    74
    ],
    "Tom B.": [
     0,
@@ -2251,7 +2251,7 @@
     54,
     53,
     54,
-    54
+    56
    ],
    "Andrew S.": [
     2,
@@ -2289,7 +2289,7 @@
     63,
     65,
     73,
-    73
+    75
    ],
    "Lilly V.": [
     0,
@@ -2365,7 +2365,7 @@
     62,
     66,
     69,
-    69
+    71
    ],
    "Dan V.": [
     2,
@@ -2403,7 +2403,7 @@
     73,
     77,
     80,
-    80
+    82
    ],
    "Jack S.": [
     2,
@@ -2441,7 +2441,7 @@
     68,
     70,
     74,
-    74
+    76
    ],
    "Rob W.": [
     2,
@@ -2479,7 +2479,7 @@
     69,
     73,
     77,
-    77
+    79
    ],
    "Dan H.": [
     2,
@@ -2517,7 +2517,7 @@
     60,
     66,
     65,
-    65
+    67
    ]
   },
   "rank": {
@@ -2633,7 +2633,7 @@
     18,
     18,
     17,
-    17
+    18
    ],
    "Tyler B.": [
     9,
@@ -2785,7 +2785,7 @@
     10,
     7,
     8,
-    8
+    7
    ],
    "Tom B.": [
     9,
@@ -2823,7 +2823,7 @@
     7,
     11,
     6,
-    6
+    8
    ],
    "Sarge M.": [
     9,
@@ -2861,7 +2861,7 @@
     3,
     4,
     2,
-    2
+    3
    ],
    "Matt C.": [
     9,
@@ -2899,7 +2899,7 @@
     1,
     1,
     3,
-    3
+    4
    ],
    "Walt S.": [
     9,
@@ -3013,7 +3013,7 @@
     4,
     4,
     8,
-    8
+    9
    ],
    "Lucas V.": [
     1,
@@ -3165,7 +3165,7 @@
     4,
     3,
     3,
-    3
+    2
    ],
    "Dan H.": [
     1,
@@ -3213,20 +3213,24 @@
   "leader": [
    {
     "name": "Dan V.",
-    "value": 80
+    "value": 82
    }
   ],
   "hot": [
    {
     "name": "John S.",
     "value": 17
+   },
+   {
+    "name": "Andrew S.",
+    "value": 17
+   },
+   {
+    "name": "Lucas V.",
+    "value": 17
    }
   ],
   "mover": [
-   {
-    "name": "Sarge M.",
-    "value": 3
-   },
    {
     "name": "Andrew S.",
     "value": 3
@@ -3237,8 +3241,6 @@
    }
   ]
  },
- "notes": [
-  "ESPN odds missing for 2 game(s); counted as 50/50."
- ],
+ "notes": [],
  "problems": []
 }
