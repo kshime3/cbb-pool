@@ -48,12 +48,13 @@
         const aria = on ? ` aria-sort="${dir > 0 ? 'ascending' : 'descending'}"` : '';
         return `<th class="${c.cls || ''}"${aria}><button type="button" data-k="${c.key}">${c.label}<span class="arrow">${on ? (dir > 0 ? '▲' : '▼') : ''}</span></button></th>`;
       }).join('');
-      const body = sorted.map((r) => {
+      const body = sorted.map((r, i) => {
         const isOpen = opts.detail && open === r.name;
         const cls = [opts.rowClass ? opts.rowClass(r) : '', opts.detail ? 'click' : '', isOpen ? 'open' : ''].join(' ').trim();
         const aria = opts.detail ? ` aria-expanded="${isOpen}"` : '';
         const main = `<tr class="${cls}" data-name="${esc(r.name)}"${aria}>${cols.map((c) => `<td class="${c.cls || ''}">${c.html ? c.html(r) : esc(r[c.key] ?? '—')}</td>`).join('')}</tr>`;
-        return isOpen ? main + `<tr class="detail"><td colspan="${cols.length}"><div class="detail-in">${opts.detail(r)}</div></td></tr>` : main;
+        const extra = opts.after ? opts.after(r, i, sorted, sortKey, dir) : '';
+        return (isOpen ? main + `<tr class="detail"><td colspan="${cols.length}"><div class="detail-in">${opts.detail(r)}</div></td></tr>` : main) + extra;
       }).join('');
       el.innerHTML = `<thead><tr>${head}</tr></thead><tbody>${body}</tbody>`;
     }
@@ -92,14 +93,12 @@
 
   function tiles() {
     const reg = leaders('regPts');
-    const regMoney = D.entries.find((e) => e.name === reg.names[0]).regPayout;
     $('t-reg').textContent = D.gamesPlayed ? joinNames(reg.names) : '—';
-    $('t-reg-s').textContent = D.gamesPlayed ? `${reg.best} pts · ${money(regMoney)} if it ended now` : 'No games yet';
+    $('t-reg-s').textContent = D.gamesPlayed ? `${reg.best} pts` : 'No games yet';
     if (D.tournamentStarted) {
       const t = leaders('tourPts');
-      const tMoney = D.entries.find((e) => e.name === t.names[0]).tourPayout;
       $('t-tour').textContent = joinNames(t.names);
-      $('t-tour-s').textContent = `${t.best} pts · ${money(tMoney)} if it ended now`;
+      $('t-tour-s').textContent = `${t.best} pts`;
     } else {
       $('t-tour').textContent = '—';
       $('t-tour-s').textContent = 'Starts in March';
@@ -107,29 +106,11 @@
     $('t-entries').textContent = D.entries.length;
     $('t-entries-s').textContent = `${money(D.entryFee)} each`;
     $('t-pot').textContent = money(D.pot.total);
-    $('t-pot-s').textContent = `Regular ${money(sum(D.pot.regular))} · Tourney ${money(sum(D.pot.tournament))}`;
-  }
-
-  function chart() {
-    const rows = D.entries.slice().sort((a, b) => b.regPts - a.regPts || a.name.localeCompare(b.name));
-    const rankList = D.entries.map((e) => e.regRank);
-    const max = Math.max(0, ...rows.map((r) => r.regPts));
-    const min = Math.min(0, ...rows.map((r) => r.regPts));
-    const span = max - min || 1;
-    // leave room at the right for the label (points · games left)
-    const SCALE = 54;
-    const zero = (-min / span) * SCALE;
-    $('chart').innerHTML = rows.map((r) => {
-      const w = (Math.abs(r.regPts) / span) * SCALE;
-      const neg = r.regPts < 0;
-      const left = neg ? zero - w : zero;
-      const lab = neg ? `right:${100 - left + 1}%` : `left:${zero + w + 1.5}%`;
-      return `<button type="button" role="listitem" class="bar-row" data-name="${esc(r.name)}" aria-label="${esc(r.name)}: ${r.regPts} points${r.gamesLeft ? `, ${r.gamesLeft} games left` : ''}">
-        <span class="bar-rank">${rankLabel(r.regRank, rankList)}</span>
-        <span class="bar-name">${esc(r.name)}${r.badges && r.badges.length ? ` <span class="bar-bdg">${emojis(r)}</span>` : ''}</span>
-        <span class="bar-track"><span class="bar-zero" style="left:${zero}%"></span>${w ? `<span class="bar${neg ? ' neg' : ''}" style="left:${left}%;width:${w}%"></span>` : ''}<span class="bar-val" style="${lab}">${r.regPts}${r.gamesLeft ? `<span class="bar-left"> · ${r.gamesLeft} gm left</span>` : ''}</span></span>
-      </button>`;
-    }).join('');
+    $('t-pot-s').textContent = `${money(sum(D.pot.regular))} reg · ${money(sum(D.pot.tournament))} tourney`;
+    // slim bar shown on every tab except Standings
+    $('slim-led').innerHTML = D.gamesPlayed
+      ? `${esc(joinNames(reg.names))} ${reg.best}<span class="slim-pot"> · Pot ${money(D.pot.total)}</span>`
+      : `Pot ${money(D.pot.total)}`;
   }
 
   const ROUND_SHORT = { PI: 'Play-in', R64: 'R64', R32: 'R32', S16: 'S16', E8: 'E8', F4: 'F4', C: 'Title' };
@@ -149,23 +130,32 @@
   let standingsTable;
   function standings() {
     const rr = D.entries.map((e) => e.regRank);
+    const max = Math.max(1, ...D.entries.map((e) => e.regPts));
+    const nameCell = (r) => {
+      const w = Math.max(0, Math.round((r.regPts / max) * 100));
+      const left = r.gamesLeft ? `<span class="lb-left">${r.gamesLeft} gm left</span>` : '';
+      return `<span class="lb-name"><span class="nm">${esc(r.name)}</span>${r.badges && r.badges.length ? `<span class="lb-bdg" title="${esc(r.badges.map((k) => BADGE[k].long).join(', '))}">${emojis(r)}</span>` : ''}</span>` +
+        `<span class="lb-sub"><span class="thin"><i style="width:${w}%"></i></span>${left}</span>`;
+    };
     const cols = [
-      { key: 'name', label: 'Entry', cls: 'l', asc: true, html: (r) => esc(r.name) + (r.badges && r.badges.length ? `<span class="bdgs">${chips(r)}</span>` : '') },
-      { key: 'regRank', label: 'Rank', asc: true, html: (r) => rankPill(r.regRank, rr) + (D.history ? moveHtml(r.move) : '') },
-      ...(D.history ? [{ key: 'gained', label: 'Last<br>day', html: (r) => ptsHtml(r.gained) }] : []),
-      { key: 'regPts', label: 'Pts', html: (r) => r.regPts + (r.regPayout && D.gamesPlayed ? badge(r.regPayout) : '') },
-      ...(hasProj() ? [
-        { key: 'projRegPts', label: 'Proj<br>pts', html: (r) => `<span class="proj">${proj(r.projRegPts)}</span>` },
-        { key: 'projRank', label: 'Proj<br>rank', asc: true, html: (r) => `<span class="proj">${rankLabel(r.projRank, D.entries.map((e) => e.projRank))}</span>` },
-      ] : []),
-      { key: 'gamesLeft', label: 'Games<br>left' },
-      { key: 'dropped', label: 'Dropped', cls: 'l', sort: (r) => r.dropped.join(), html: (r) => esc(r.dropped.join(', ')) },
-      { key: 'salary', label: 'Salary', html: (r) => money(r.salary) },
+      { key: 'regRank', label: '#', cls: 'c-rk', asc: true, html: (r) => `<span class="rk">${rankLabel(r.regRank, rr)}</span>` },
+      { key: 'name', label: 'Entry', cls: 'l c-nm', asc: true, html: nameCell },
+      ...(D.history ? [{ key: 'move', label: 'Move', cls: 'c-mv', html: (r) => moveHtml(r.move) }] : []),
+      { key: 'regPts', label: 'Pts', cls: 'c-pt' },
+      ...(hasProj() ? [{ key: 'projRegPts', label: 'Proj', cls: 'c-pr', html: (r) => proj(r.projRegPts) }] : []),
     ];
+    // "Paid places" line under the last entry in the money (only in rank order)
+    const after = (r, i, sorted, key, dir) => {
+      if (key !== 'regRank' || dir !== 1 || !D.gamesPlayed || !r.regPayout) return '';
+      const next = sorted[i + 1];
+      if (next && next.regPayout) return '';
+      return `<tr class="paid"><td colspan="${cols.length}">Paid places: ${place(D.pot.regular)}</td></tr>`;
+    };
     standingsTable = sortableTable($('standings'), cols, D.entries, {
       sortKey: 'regRank', dir: 1,
       rowClass: () => 'click',
       onRow: (n) => { select(n); showTab('roster'); },
+      after,
     });
   }
 
@@ -293,8 +283,8 @@
   function ticker() {
     if (!D.history || D.history.days.length < 2) return;
     const movers = D.entries.filter((e) => e.move).sort((a, b) => Math.abs(b.move) - Math.abs(a.move) || b.gained - a.gained || a.name.localeCompare(b.name));
-    const day = new Date(D.entries[0].since + 'T12:00:00').toLocaleDateString(undefined, { weekday: 'short' }).toUpperCase();
-    $('ticker-label').textContent = 'SINCE ' + day;
+    const day = new Date(D.entries[0].since + 'T12:00:00').toLocaleDateString(undefined, { weekday: 'short' });
+    $('ticker-label').textContent = 'Since ' + day;
     const items = movers.length
       ? movers.map((e) => `<span class="tk ${e.move > 0 ? 'up' : 'down'}">${e.move > 0 ? '▲' : '▼'} ${esc(e.name.toUpperCase())} ${e.move > 0 ? '+' : '−'}${Math.abs(e.move)}</span>`)
       : [`<span class="tk">NO PLACE CHANGES</span>`];
@@ -474,11 +464,15 @@
       $('tab-' + t).hidden = t !== name;
       $('btn-' + t).setAttribute('aria-selected', String(t === name));
     });
+    document.body.dataset.tab = name;
+    $('hero').hidden = name !== 'standings';
+    $('slim').hidden = name === 'standings';
     if (!fromHash && location.hash !== '#' + name) history.replaceState(null, '', '#' + name);
     if (name === 'tonight') loadTonight(false); else clearTimeout(NIGHT.timer);
     // If you've scrolled past the header, jump back to the top of the new tab.
+    // (other tabs have the slim sticky bar instead of the header, so they go to the very top)
     const mainTop = document.querySelector('main').getBoundingClientRect().top + window.scrollY;
-    if (window.scrollY > mainTop) window.scrollTo(0, mainTop - 8);
+    if (window.scrollY > mainTop) window.scrollTo(0, name === 'standings' ? mainTop - 8 : 0);
   }
 
   function render() {
@@ -486,7 +480,7 @@
     $('season').textContent = D.season;
     const t = new Date(D.checkedAt);
     $('updated').dateTime = D.checkedAt;
-    $('updated').textContent = t.toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
+    $('updated').textContent = t.toLocaleDateString(undefined, { weekday: 'short' }) + ' ' + t.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
     $('reg-payout-text').textContent = `${money(sum(D.pot.regular))} total (${place(D.pot.regular)})`;
     let saved = null;
     try { saved = localStorage.getItem('cbbpool_entry'); } catch (e) { /* ignore */ }
@@ -498,9 +492,9 @@
     $('tour-pick').innerHTML = opts;
     $('entry-pick').onchange = (e) => select(e.target.value);
     $('tour-pick').onchange = (e) => select(e.target.value);
-    $('chart').onclick = (e) => { const b = e.target.closest('.bar-row'); if (b) { select(b.dataset.name); showTab('roster'); } };
     document.body.classList.toggle('no-proj', !hasProj());
-    alerts(); tiles(); chart(); standings(); teamsTable(); tourney(); ticker(); race(); weekBoard();
+    raceSel = selected; // rank race opens on this viewer's last pick, else the leader
+    alerts(); tiles(); standings(); teamsTable(); tourney(); ticker(); race(); weekBoard();
     select(selected);
     wireTonight();
     if (!$('tab-tonight').hidden) loadTonight(false);
@@ -510,8 +504,11 @@
     const b = e.target.closest('button[data-tab]');
     if (b) showTab(b.dataset.tab);
   });
-  window.addEventListener('hashchange', () => showTab(location.hash.slice(1), true));
+  window.addEventListener('hashchange', () => { showTab(location.hash.slice(1), true); window.scrollTo(0, 0); });
   showTab(location.hash.slice(1), true);
+  // A link like #roster also matches table#roster, so the browser would jump down to it: start at the top.
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  window.addEventListener('load', () => { if (TABS.includes(location.hash.slice(1))) window.scrollTo(0, 0); });
 
   fetch('data/standings.json?t=' + Date.now(), { cache: 'no-store' })
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
