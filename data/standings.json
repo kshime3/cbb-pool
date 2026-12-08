@@ -1,7 +1,7 @@
 {
  "title": "College Hoops Salary-Cap Pool",
  "season": "2026-27",
- "checkedAt": "2026-12-06T22:05:52.723Z",
+ "checkedAt": "2026-12-08T00:33:47.954Z",
  "entryFee": 25,
  "pot": {
   "total": 450,
@@ -16,7 +16,7 @@
  },
  "tournamentStarted": false,
  "projections": "ESPN Matchup Predictor (BPI)",
- "gamesPlayed": 421,
+ "gamesPlayed": 426,
  "entries": [
   {
    "name": "Rich K.",
@@ -35,7 +35,7 @@
    "regPts": 69,
    "tourPts": 0,
    "gamesLeft": 133,
-   "projRegPts": 217.7,
+   "projRegPts": 216.3,
    "projRank": 7,
    "regRank": 11,
    "tourRank": 1,
@@ -60,17 +60,17 @@
     "Saint Louis"
    ],
    "salary": 101,
-   "regPts": 64,
+   "regPts": 66,
    "tourPts": 0,
-   "gamesLeft": 134,
-   "projRegPts": 209.8,
+   "gamesLeft": 133,
+   "projRegPts": 210.3,
    "projRank": 8,
    "regRank": 13,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 0,
+   "gained": 2,
    "since": "2026-12-05",
    "badges": []
   },
@@ -91,7 +91,7 @@
    "regPts": 54,
    "tourPts": 0,
    "gamesLeft": 136,
-   "projRegPts": 157.7,
+   "projRegPts": 157.8,
    "projRank": 17,
    "regRank": 18,
    "tourRank": 1,
@@ -113,20 +113,20 @@
     "Creighton"
    ],
    "dropped": [
-    "North Carolina"
+    "Michigan"
    ],
    "salary": 101,
-   "regPts": 63,
+   "regPts": 64,
    "tourPts": 0,
-   "gamesLeft": 135,
-   "projRegPts": 180.1,
-   "projRank": 14,
+   "gamesLeft": 134,
+   "projRegPts": 179.3,
+   "projRank": 13,
    "regRank": 14,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 0,
+   "gained": 1,
    "since": "2026-12-05",
    "badges": []
   },
@@ -207,11 +207,11 @@
    "gamesLeft": 137,
    "projRegPts": 243.5,
    "projRank": 1,
-   "regRank": 7,
+   "regRank": 8,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 1,
+   "move": 0,
    "gained": 2,
    "since": "2026-12-05",
    "badges": []
@@ -235,11 +235,11 @@
    "gamesLeft": 134,
    "projRegPts": 177.7,
    "projRank": 15,
-   "regRank": 8,
+   "regRank": 9,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": -2,
+   "move": -3,
    "gained": 0,
    "since": "2026-12-05",
    "badges": []
@@ -261,13 +261,13 @@
    "regPts": 78,
    "tourPts": 0,
    "gamesLeft": 134,
-   "projRegPts": 219.8,
+   "projRegPts": 219.9,
    "projRank": 5,
-   "regRank": 3,
+   "regRank": 4,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": -1,
+   "move": -2,
    "gained": 0,
    "since": "2026-12-05",
    "badges": []
@@ -286,17 +286,17 @@
     "Gonzaga"
    ],
    "salary": 101,
-   "regPts": 77,
+   "regPts": 81,
    "tourPts": 0,
-   "gamesLeft": 135,
-   "projRegPts": 204.8,
+   "gamesLeft": 133,
+   "projRegPts": 206.8,
    "projRank": 10,
-   "regRank": 4,
+   "regRank": 2,
    "tourRank": 1,
-   "regPayout": 0,
+   "regPayout": 50,
    "tourPayout": 8.33,
-   "move": -1,
-   "gained": 0,
+   "move": 1,
+   "gained": 4,
    "since": "2026-12-05",
    "badges": []
   },
@@ -314,17 +314,17 @@
     "Purdue"
    ],
    "salary": 92,
-   "regPts": 56,
+   "regPts": 55,
    "tourPts": 0,
-   "gamesLeft": 136,
-   "projRegPts": 181.2,
-   "projRank": 13,
+   "gamesLeft": 135,
+   "projRegPts": 179.1,
+   "projRank": 14,
    "regRank": 17,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 2,
+   "gained": 1,
    "since": "2026-12-05",
    "badges": []
   },
@@ -344,19 +344,18 @@
    "salary": 97,
    "regPts": 75,
    "tourPts": 0,
-   "gamesLeft": 136,
+   "gamesLeft": 135,
    "projRegPts": 198.5,
    "projRank": 11,
-   "regRank": 6,
+   "regRank": 7,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
+   "move": -1,
    "gained": 2,
    "since": "2026-12-05",
    "badges": [
-    "hot",
-    "mover"
+    "hot"
    ]
   },
   {
@@ -373,17 +372,17 @@
     "Purdue"
    ],
    "salary": 98,
-   "regPts": 72,
+   "regPts": 76,
    "tourPts": 0,
-   "gamesLeft": 136,
-   "projRegPts": 209.4,
+   "gamesLeft": 134,
+   "projRegPts": 210,
    "projRank": 9,
-   "regRank": 9,
+   "regRank": 5,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": -1,
-   "gained": 0,
+   "move": 3,
+   "gained": 4,
    "since": "2026-12-05",
    "badges": []
   },
@@ -490,19 +489,21 @@
     "UConn"
    ],
    "salary": 100,
-   "regPts": 79,
+   "regPts": 81,
    "tourPts": 0,
-   "gamesLeft": 137,
-   "projRegPts": 238.5,
+   "gamesLeft": 136,
+   "projRegPts": 238.6,
    "projRank": 3,
    "regRank": 2,
    "tourRank": 1,
-   "regPayout": 100,
+   "regPayout": 50,
    "tourPayout": 8.33,
    "move": 1,
-   "gained": 2,
+   "gained": 4,
    "since": "2026-12-05",
-   "badges": []
+   "badges": [
+    "hot"
+   ]
   },
   {
    "name": "Dan H.",
@@ -521,7 +522,7 @@
    "regPts": 67,
    "tourPts": 0,
    "gamesLeft": 135,
-   "projRegPts": 217.9,
+   "projRegPts": 216.5,
    "projRank": 6,
    "regRank": 12,
    "tourRank": 1,
@@ -708,8 +709,8 @@
    "salary": 32,
    "espnId": 2633,
    "w": 8,
-   "l": 1,
-   "regPts": 15,
+   "l": 2,
+   "regPts": 14,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -719,16 +720,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-07T00:00Z",
-    "opp": "NC State",
-    "home": true
+    "date": "2026-12-12T01:00Z",
+    "opp": "Purdue",
+    "home": false
    },
-   "gamesLeft": 23,
-   "projW": 23.3,
-   "projL": 8.7,
-   "projPts": 37.9,
+   "gamesLeft": 22,
+   "projW": 22.6,
+   "projL": 9.4,
+   "projPts": 35.8,
    "owners": 1,
-   "ptsPerDollar": 0.47
+   "ptsPerDollar": 0.44
   },
   {
    "name": "Virginia",
@@ -950,7 +951,7 @@
    "gamesLeft": 23,
    "projW": 23.3,
    "projL": 7.7,
-   "projPts": 38.8,
+   "projPts": 38.9,
    "owners": 1,
    "ptsPerDollar": 0.65
   },
@@ -959,9 +960,9 @@
    "conf": "B12",
    "salary": 20,
    "espnId": 2305,
-   "w": 8,
+   "w": 9,
    "l": 1,
-   "regPts": 15,
+   "regPts": 17,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -971,16 +972,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-06T22:00Z",
-    "opp": "Missouri",
+    "date": "2026-12-13T01:00Z",
+    "opp": "UConn",
     "home": false
    },
-   "gamesLeft": 23,
-   "projW": 24,
-   "projL": 8,
-   "projPts": 39.9,
+   "gamesLeft": 22,
+   "projW": 24.3,
+   "projL": 7.7,
+   "projPts": 40.8,
    "owners": 1,
-   "ptsPerDollar": 0.75
+   "ptsPerDollar": 0.85
   },
   {
    "name": "Michigan",
@@ -1043,9 +1044,9 @@
    "conf": "SEC",
    "salary": 11,
    "espnId": 238,
-   "w": 9,
+   "w": 10,
    "l": 0,
-   "regPts": 18,
+   "regPts": 20,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -1055,16 +1056,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-07T01:00Z",
-    "opp": "California",
-    "home": false
+    "date": "2026-12-12T19:00Z",
+    "opp": "West Georgia",
+    "home": true
    },
-   "gamesLeft": 23,
-   "projW": 26.6,
-   "projL": 5.4,
-   "projPts": 47.7,
+   "gamesLeft": 22,
+   "projW": 26.7,
+   "projL": 5.3,
+   "projPts": 48.2,
    "owners": 3,
-   "ptsPerDollar": 1.64
+   "ptsPerDollar": 1.82
   },
   {
    "name": "Kentucky",
@@ -1172,9 +1173,9 @@
     "home": false
    },
    "gamesLeft": 22,
-   "projW": 15,
-   "projL": 17,
-   "projPts": 12.9,
+   "projW": 14.9,
+   "projL": 17.1,
+   "projPts": 12.8,
    "owners": 5,
    "ptsPerDollar": 0.33
   },
@@ -1211,9 +1212,9 @@
    "conf": "ACC",
    "salary": 3,
    "espnId": 153,
-   "w": 5,
+   "w": 6,
    "l": 3,
-   "regPts": 7,
+   "regPts": 9,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -1223,16 +1224,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-06T20:00Z",
-    "opp": "Butler",
-    "home": true
+    "date": "2026-12-12T17:00Z",
+    "opp": "Georgetown",
+    "home": false
    },
-   "gamesLeft": 24,
-   "projW": 17.4,
-   "projL": 14.6,
-   "projPts": 20.2,
+   "gamesLeft": 23,
+   "projW": 17.6,
+   "projL": 14.4,
+   "projPts": 20.8,
    "owners": 2,
-   "ptsPerDollar": 2.33
+   "ptsPerDollar": 3
   },
   {
    "name": "Villanova",
@@ -1267,9 +1268,9 @@
    "conf": "SEC",
    "salary": 3,
    "espnId": 245,
-   "w": 8,
+   "w": 9,
    "l": 1,
-   "regPts": 15,
+   "regPts": 17,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -1279,16 +1280,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-06T21:00Z",
-    "opp": "AR-Pine Bluff",
+    "date": "2026-12-12T20:00Z",
+    "opp": "Florida St",
     "home": true
    },
-   "gamesLeft": 23,
+   "gamesLeft": 22,
    "projW": 21.4,
    "projL": 10.6,
-   "projPts": 32.1,
+   "projPts": 32.2,
    "owners": 2,
-   "ptsPerDollar": 5
+   "ptsPerDollar": 5.67
   },
   {
    "name": "VCU",
@@ -1312,9 +1313,9 @@
     "home": true
    },
    "gamesLeft": 23,
-   "projW": 24.1,
-   "projL": 6.9,
-   "projPts": 41.2,
+   "projW": 23.6,
+   "projL": 7.4,
+   "projPts": 39.8,
    "owners": 3,
    "ptsPerDollar": 5
   },
@@ -1508,9 +1509,9 @@
     "home": false
    },
    "gamesLeft": 23,
-   "projW": 25.3,
-   "projL": 6.7,
-   "projPts": 44,
+   "projW": 25.4,
+   "projL": 6.6,
+   "projPts": 44.1,
    "owners": 2,
    "ptsPerDollar": 7.5
   },
@@ -1536,9 +1537,9 @@
     "home": false
    },
    "gamesLeft": 22,
-   "projW": 23.7,
-   "projL": 8.3,
-   "projPts": 39.2,
+   "projW": 23.9,
+   "projL": 8.1,
+   "projPts": 39.8,
    "owners": 1,
    "ptsPerDollar": 10
   },
@@ -1620,9 +1621,9 @@
     "home": false
    },
    "gamesLeft": 21,
-   "projW": 22,
-   "projL": 10,
-   "projPts": 34.1,
+   "projW": 22.1,
+   "projL": 9.9,
+   "projPts": 34.2,
    "owners": 1,
    "ptsPerDollar": 6.5
   },
@@ -1676,9 +1677,9 @@
     "home": true
    },
    "gamesLeft": 24,
-   "projW": 22.2,
-   "projL": 8.8,
-   "projPts": 35.6,
+   "projW": 21.8,
+   "projL": 9.2,
+   "projPts": 34.3,
    "owners": 2,
    "ptsPerDollar": 8
   },
@@ -1909,7 +1910,7 @@
     62,
     62,
     64,
-    64
+    66
    ],
    "Jack D.": [
     0,
@@ -1985,7 +1986,7 @@
     62,
     62,
     63,
-    63
+    64
    ],
    "Pete H.": [
     0,
@@ -2213,7 +2214,7 @@
     78,
     78,
     77,
-    77
+    81
    ],
    "Walt S.": [
     0,
@@ -2251,7 +2252,7 @@
     54,
     53,
     54,
-    56
+    55
    ],
    "Andrew S.": [
     2,
@@ -2327,7 +2328,7 @@
     69,
     71,
     72,
-    72
+    76
    ],
    "Lucas V.": [
     2,
@@ -2479,7 +2480,7 @@
     69,
     73,
     77,
-    79
+    81
    ],
    "Dan H.": [
     2,
@@ -2785,7 +2786,7 @@
     10,
     7,
     8,
-    7
+    8
    ],
    "Tom B.": [
     9,
@@ -2823,7 +2824,7 @@
     7,
     11,
     6,
-    8
+    9
    ],
    "Sarge M.": [
     9,
@@ -2861,7 +2862,7 @@
     3,
     4,
     2,
-    3
+    4
    ],
    "Matt C.": [
     9,
@@ -2899,7 +2900,7 @@
     1,
     1,
     3,
-    4
+    2
    ],
    "Walt S.": [
     9,
@@ -2975,7 +2976,7 @@
     9,
     11,
     6,
-    6
+    7
    ],
    "Lilly V.": [
     9,
@@ -3013,7 +3014,7 @@
     4,
     4,
     8,
-    9
+    5
    ],
    "Lucas V.": [
     1,
@@ -3228,19 +3229,21 @@
    {
     "name": "Lucas V.",
     "value": 17
+   },
+   {
+    "name": "Rob W.",
+    "value": 17
    }
   ],
   "mover": [
-   {
-    "name": "Andrew S.",
-    "value": 3
-   },
    {
     "name": "Lucas V.",
     "value": 3
    }
   ]
  },
- "notes": [],
+ "notes": [
+  "ESPN odds missing for 3 game(s); counted as 50/50."
+ ],
  "problems": []
 }
