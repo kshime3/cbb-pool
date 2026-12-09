@@ -1,7 +1,7 @@
 {
  "title": "College Hoops Salary-Cap Pool",
  "season": "2026-27",
- "checkedAt": "2026-12-08T22:27:08.793Z",
+ "checkedAt": "2026-12-09T01:00:17.969Z",
  "entryFee": 25,
  "pot": {
   "total": 450,
@@ -289,7 +289,7 @@
    "regPts": 83,
    "tourPts": 0,
    "gamesLeft": 132,
-   "projRegPts": 209,
+   "projRegPts": 209.1,
    "projRank": 10,
    "regRank": 1,
    "tourRank": 1,
@@ -348,7 +348,7 @@
    "regPts": 75,
    "tourPts": 0,
    "gamesLeft": 135,
-   "projRegPts": 198.5,
+   "projRegPts": 198.6,
    "projRank": 11,
    "regRank": 7,
    "tourRank": 1,
@@ -523,7 +523,7 @@
    "regPts": 69,
    "tourPts": 0,
    "gamesLeft": 133,
-   "projRegPts": 218,
+   "projRegPts": 217.9,
    "projRank": 6,
    "regRank": 12,
    "tourRank": 1,
@@ -980,7 +980,7 @@
    "gamesLeft": 22,
    "projW": 24.4,
    "projL": 7.6,
-   "projPts": 41.1,
+   "projPts": 41.2,
    "owners": 1,
    "ptsPerDollar": 0.85
   },
@@ -1594,9 +1594,9 @@
     "home": true
    },
    "gamesLeft": 23,
-   "projW": 21,
-   "projL": 11,
-   "projPts": 31.1,
+   "projW": 21.1,
+   "projL": 10.9,
+   "projPts": 31.2,
    "owners": 1,
    "ptsPerDollar": 6
   },
@@ -1764,7 +1764,7 @@
    "gamesLeft": 22,
    "projW": 15.7,
    "projL": 16.3,
-   "projPts": 15.1,
+   "projPts": 15,
    "owners": 1,
    "ptsPerDollar": 8
   },
