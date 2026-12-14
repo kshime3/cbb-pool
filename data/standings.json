@@ -1,7 +1,7 @@
 {
  "title": "College Hoops Salary-Cap Pool",
  "season": "2026-27",
- "checkedAt": "2026-12-14T02:31:03.855Z",
+ "checkedAt": "2026-12-14T05:20:51.945Z",
  "entryFee": 25,
  "pot": {
   "total": 450,
@@ -16,7 +16,7 @@
  },
  "tournamentStarted": false,
  "projections": "ESPN Matchup Predictor (BPI)",
- "gamesPlayed": 496,
+ "gamesPlayed": 497,
  "entries": [
   {
    "name": "Rich K.",
@@ -120,7 +120,7 @@
    "tourPts": 0,
    "gamesLeft": 125,
    "projRegPts": 179.5,
-   "projRank": 14,
+   "projRank": 15,
    "regRank": 14,
    "tourRank": 1,
    "regPayout": 0,
@@ -231,17 +231,17 @@
     "Purdue"
    ],
    "salary": 101,
-   "regPts": 86,
+   "regPts": 88,
    "tourPts": 0,
-   "gamesLeft": 124,
-   "projRegPts": 178.4,
-   "projRank": 15,
+   "gamesLeft": 123,
+   "projRegPts": 179.9,
+   "projRank": 14,
    "regRank": 7,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 1,
-   "gained": 2,
+   "gained": 4,
    "since": "2026-12-12",
    "badges": []
   },
@@ -259,17 +259,17 @@
     "Gonzaga"
    ],
    "salary": 99,
-   "regPts": 88,
+   "regPts": 90,
    "tourPts": 0,
-   "gamesLeft": 124,
-   "projRegPts": 217.8,
+   "gamesLeft": 123,
+   "projRegPts": 219.3,
    "projRank": 6,
-   "regRank": 6,
+   "regRank": 3,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": -2,
-   "gained": -1,
+   "move": 1,
+   "gained": 1,
    "since": "2026-12-12",
    "badges": []
   },
@@ -376,11 +376,11 @@
    "gamesLeft": 124,
    "projRegPts": 210.7,
    "projRank": 9,
-   "regRank": 7,
+   "regRank": 8,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
+   "move": -1,
    "gained": 0,
    "since": "2026-12-12",
    "badges": []
@@ -1096,9 +1096,9 @@
    "conf": "B10",
    "salary": 8,
    "espnId": 26,
-   "w": 9,
+   "w": 10,
    "l": 1,
-   "regPts": 17,
+   "regPts": 19,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -1108,16 +1108,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-14T01:00Z",
-    "opp": "Washington",
-    "home": false
+    "date": "2026-12-19T21:30Z",
+    "opp": "Quinnipiac",
+    "home": true
    },
-   "gamesLeft": 22,
-   "projW": 24.7,
-   "projL": 7.3,
-   "projPts": 42.1,
+   "gamesLeft": 21,
+   "projW": 25.2,
+   "projL": 6.8,
+   "projPts": 43.6,
    "owners": 2,
-   "ptsPerDollar": 2.13
+   "ptsPerDollar": 2.38
   },
   {
    "name": "BYU",
@@ -2197,7 +2197,7 @@
     78,
     78,
     84,
-    86
+    88
    ],
    "Sarge M.": [
     0,
@@ -2242,7 +2242,7 @@
     86,
     86,
     89,
-    88
+    90
    ],
    "Matt C.": [
     0,
@@ -3054,7 +3054,7 @@
     3,
     3,
     4,
-    6
+    3
    ],
    "Matt C.": [
     9,
@@ -3234,7 +3234,7 @@
     8,
     8,
     7,
-    7
+    8
    ],
    "Lucas V.": [
     1,
@@ -3489,8 +3489,6 @@
    }
   ]
  },
- "notes": [
-  "ESPN odds missing for 1 game(s); counted as 50/50."
- ],
+ "notes": [],
  "problems": []
 }
