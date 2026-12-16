@@ -481,12 +481,27 @@
     if (window.scrollY > mainTop) window.scrollTo(0, mainTop - 8);
   }
 
+  // "🕒 Updated Tue, Dec 15 at 6:44 AM · 3 hours ago" at the top of Standings (owner's pick, Dec 16)
+  function updLine() {
+    const t = new Date(D.checkedAt);
+    const day = t.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
+    const time = t.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' });
+    const mins = Math.max(0, Math.round((Date.now() - t) / 60000));
+    const ago = mins < 1 ? 'just now'
+      : mins < 60 ? `${mins} min ago`
+      : mins < 60 * 24 ? `${Math.round(mins / 60)} hour${Math.round(mins / 60) === 1 ? '' : 's'} ago`
+      : `${Math.round(mins / 1440)} day${Math.round(mins / 1440) === 1 ? '' : 's'} ago`;
+    $('upd-line').innerHTML = `<span aria-hidden="true">🕒</span> Updated ${esc(day)} at ${esc(time)} · <span class="upd-ago">${ago}</span>`;
+  }
+
   function render() {
     document.title = D.title;
     $('season').textContent = D.season;
     const t = new Date(D.checkedAt);
     $('updated').dateTime = D.checkedAt;
     $('updated').textContent = t.toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
+    updLine();
+    setInterval(updLine, 60000);
     $('reg-payout-text').textContent = `${money(sum(D.pot.regular))} total (${place(D.pot.regular)})`;
     let saved = null;
     try { saved = localStorage.getItem('cbbpool_entry'); } catch (e) { /* ignore */ }

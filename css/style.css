@@ -383,3 +383,7 @@ html, body { overflow-x: clip; }
   .bar-left { font-size: 10px; }
 }
 @media (max-width: 339px) { .bar-left { display: none; } }
+
+/* last-updated line at the top of Standings (owner's pick, Dec 16) */
+.upd-line { margin: 0 0 12px; font-size: 13px; color: var(--muted); text-align: center; }
+.upd-ago { font-weight: 600; color: var(--ink); }
