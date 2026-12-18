@@ -1,7 +1,7 @@
 {
  "title": "College Hoops Salary-Cap Pool",
  "season": "2026-27",
- "checkedAt": "2026-12-17T19:24:45.946Z",
+ "checkedAt": "2026-12-18T16:49:38.443Z",
  "entryFee": 25,
  "pot": {
   "total": 450,
@@ -16,7 +16,7 @@
  },
  "tournamentStarted": false,
  "projections": "ESPN Matchup Predictor (BPI)",
- "gamesPlayed": 516,
+ "gamesPlayed": 520,
  "entries": [
   {
    "name": "Rich K.",
@@ -35,15 +35,15 @@
    "regPts": 85,
    "tourPts": 0,
    "gamesLeft": 120,
-   "projRegPts": 212.9,
-   "projRank": 8,
+   "projRegPts": 214.9,
+   "projRank": 7,
    "regRank": 12,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 2,
-   "since": "2026-12-15",
+   "gained": 0,
+   "since": "2026-12-16",
    "badges": []
   },
   {
@@ -63,15 +63,15 @@
    "regPts": 79,
    "tourPts": 0,
    "gamesLeft": 123,
-   "projRegPts": 209.3,
+   "projRegPts": 211,
    "projRank": 10,
-   "regRank": 14,
+   "regRank": 15,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
+   "move": -1,
    "gained": 0,
-   "since": "2026-12-15",
+   "since": "2026-12-16",
    "badges": []
   },
   {
@@ -88,18 +88,18 @@
     "Purdue"
    ],
    "salary": 100,
-   "regPts": 65,
+   "regPts": 67,
    "tourPts": 0,
-   "gamesLeft": 124,
-   "projRegPts": 156,
+   "gamesLeft": 123,
+   "projRegPts": 162.2,
    "projRank": 17,
    "regRank": 17,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 0,
-   "since": "2026-12-15",
+   "gained": 2,
+   "since": "2026-12-16",
    "badges": []
   },
   {
@@ -119,15 +119,15 @@
    "regPts": 81,
    "tourPts": 0,
    "gamesLeft": 122,
-   "projRegPts": 181.3,
-   "projRank": 14,
+   "projRegPts": 180.5,
+   "projRank": 15,
    "regRank": 13,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
    "gained": 0,
-   "since": "2026-12-15",
+   "since": "2026-12-16",
    "badges": []
   },
   {
@@ -147,15 +147,15 @@
    "regPts": 65,
    "tourPts": 0,
    "gamesLeft": 122,
-   "projRegPts": 153.5,
+   "projRegPts": 154.7,
    "projRank": 18,
-   "regRank": 17,
+   "regRank": 18,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 1,
-   "gained": 2,
-   "since": "2026-12-15",
+   "move": -1,
+   "gained": 0,
+   "since": "2026-12-16",
    "badges": []
   },
   {
@@ -172,18 +172,18 @@
     "Purdue"
    ],
    "salary": 101,
-   "regPts": 76,
+   "regPts": 80,
    "tourPts": 0,
-   "gamesLeft": 124,
-   "projRegPts": 183.2,
+   "gamesLeft": 122,
+   "projRegPts": 186.6,
    "projRank": 13,
-   "regRank": 15,
+   "regRank": 14,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
-   "gained": 0,
-   "since": "2026-12-15",
+   "move": 1,
+   "gained": 4,
+   "since": "2026-12-16",
    "badges": []
   },
   {
@@ -200,20 +200,20 @@
     "New Mexico"
    ],
    "salary": 101,
-   "regPts": 96,
+   "regPts": 98,
    "tourPts": 0,
-   "gamesLeft": 124,
-   "projRegPts": 250.4,
+   "gamesLeft": 123,
+   "projRegPts": 253.4,
    "projRank": 1,
    "regRank": 2,
    "tourRank": 1,
    "regPayout": 100,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 0,
-   "since": "2026-12-15",
+   "gained": 2,
+   "since": "2026-12-16",
    "badges": [
-    "mover"
+    "hot"
    ]
   },
   {
@@ -233,15 +233,15 @@
    "regPts": 90,
    "tourPts": 0,
    "gamesLeft": 122,
-   "projRegPts": 179.9,
-   "projRank": 15,
-   "regRank": 7,
+   "projRegPts": 182.6,
+   "projRank": 14,
+   "regRank": 8,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
+   "move": -1,
    "gained": 0,
-   "since": "2026-12-15",
+   "since": "2026-12-16",
    "badges": []
   },
   {
@@ -261,15 +261,15 @@
    "regPts": 90,
    "tourPts": 0,
    "gamesLeft": 123,
-   "projRegPts": 219.1,
+   "projRegPts": 217,
    "projRank": 6,
-   "regRank": 7,
+   "regRank": 8,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
+   "move": -1,
    "gained": 0,
-   "since": "2026-12-15",
+   "since": "2026-12-16",
    "badges": []
   },
   {
@@ -289,15 +289,15 @@
    "regPts": 92,
    "tourPts": 0,
    "gamesLeft": 125,
-   "projRegPts": 213.3,
-   "projRank": 7,
+   "projRegPts": 211.3,
+   "projRank": 9,
    "regRank": 4,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
    "gained": 0,
-   "since": "2026-12-15",
+   "since": "2026-12-16",
    "badges": []
   },
   {
@@ -317,18 +317,16 @@
    "regPts": 73,
    "tourPts": 0,
    "gamesLeft": 121,
-   "projRegPts": 173.8,
+   "projRegPts": 176.1,
    "projRank": 16,
    "regRank": 16,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 2,
-   "since": "2026-12-15",
-   "badges": [
-    "hot"
-   ]
+   "gained": 0,
+   "since": "2026-12-16",
+   "badges": []
   },
   {
    "name": "Andrew S.",
@@ -347,7 +345,7 @@
    "regPts": 92,
    "tourPts": 0,
    "gamesLeft": 123,
-   "projRegPts": 195.9,
+   "projRegPts": 195.8,
    "projRank": 11,
    "regRank": 4,
    "tourRank": 1,
@@ -355,7 +353,7 @@
    "tourPayout": 8.33,
    "move": 0,
    "gained": 0,
-   "since": "2026-12-15",
+   "since": "2026-12-16",
    "badges": []
   },
   {
@@ -372,18 +370,18 @@
     "Purdue"
    ],
    "salary": 98,
-   "regPts": 88,
+   "regPts": 90,
    "tourPts": 0,
-   "gamesLeft": 123,
-   "projRegPts": 210.7,
-   "projRank": 9,
-   "regRank": 11,
+   "gamesLeft": 122,
+   "projRegPts": 211.5,
+   "projRank": 8,
+   "regRank": 8,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": -1,
-   "gained": 0,
-   "since": "2026-12-15",
+   "move": 3,
+   "gained": 2,
+   "since": "2026-12-16",
    "badges": []
   },
   {
@@ -403,7 +401,7 @@
    "regPts": 91,
    "tourPts": 0,
    "gamesLeft": 120,
-   "projRegPts": 232.7,
+   "projRegPts": 235.7,
    "projRank": 4,
    "regRank": 6,
    "tourRank": 1,
@@ -411,7 +409,7 @@
    "tourPayout": 8.33,
    "move": 0,
    "gained": 0,
-   "since": "2026-12-15",
+   "since": "2026-12-16",
    "badges": []
   },
   {
@@ -431,7 +429,7 @@
    "regPts": 93,
    "tourPts": 0,
    "gamesLeft": 120,
-   "projRegPts": 237.9,
+   "projRegPts": 238.4,
    "projRank": 3,
    "regRank": 3,
    "tourRank": 1,
@@ -439,7 +437,7 @@
    "tourPayout": 8.33,
    "move": 0,
    "gained": 0,
-   "since": "2026-12-15",
+   "since": "2026-12-16",
    "badges": []
   },
   {
@@ -459,15 +457,15 @@
    "regPts": 89,
    "tourPts": 0,
    "gamesLeft": 118,
-   "projRegPts": 192.3,
+   "projRegPts": 192.9,
    "projRank": 12,
-   "regRank": 9,
+   "regRank": 11,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 2,
-   "gained": 2,
-   "since": "2026-12-15",
+   "move": -2,
+   "gained": 0,
+   "since": "2026-12-16",
    "badges": []
   },
   {
@@ -484,20 +482,21 @@
     "UConn"
    ],
    "salary": 100,
-   "regPts": 99,
+   "regPts": 103,
    "tourPts": 0,
-   "gamesLeft": 124,
-   "projRegPts": 245,
+   "gamesLeft": 122,
+   "projRegPts": 245.9,
    "projRank": 2,
    "regRank": 1,
    "tourRank": 1,
    "regPayout": 200,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 0,
-   "since": "2026-12-15",
+   "gained": 4,
+   "since": "2026-12-16",
    "badges": [
-    "leader"
+    "leader",
+    "hot"
    ]
   },
   {
@@ -514,19 +513,22 @@
     "Oklahoma"
    ],
    "salary": 101,
-   "regPts": 89,
+   "regPts": 91,
    "tourPts": 0,
-   "gamesLeft": 122,
-   "projRegPts": 223.4,
+   "gamesLeft": 120,
+   "projRegPts": 225.1,
    "projRank": 5,
-   "regRank": 9,
+   "regRank": 6,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
-   "gained": 0,
-   "since": "2026-12-15",
-   "badges": []
+   "move": 3,
+   "gained": 2,
+   "since": "2026-12-16",
+   "badges": [
+    "hot",
+    "mover"
+   ]
   }
  ],
  "teams": [
@@ -535,9 +537,9 @@
    "conf": "ACC",
    "salary": 49,
    "espnId": 150,
-   "w": 9,
+   "w": 10,
    "l": 2,
-   "regPts": 16,
+   "regPts": 18,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -547,16 +549,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-18T01:00Z",
-    "opp": "Grambling",
+    "date": "2026-12-22T00:00Z",
+    "opp": "Texas Tech",
     "home": true
    },
-   "gamesLeft": 21,
-   "projW": 26.9,
-   "projL": 5.1,
-   "projPts": 48.8,
+   "gamesLeft": 20,
+   "projW": 26.6,
+   "projL": 5.4,
+   "projPts": 47.7,
    "owners": 5,
-   "ptsPerDollar": 0.33
+   "ptsPerDollar": 0.37
   },
   {
    "name": "Illinois",
@@ -580,9 +582,9 @@
     "home": false
    },
    "gamesLeft": 21,
-   "projW": 29.3,
-   "projL": 2.7,
-   "projPts": 55.8,
+   "projW": 29.5,
+   "projL": 2.5,
+   "projPts": 56.5,
    "owners": 6,
    "ptsPerDollar": 0.4
   },
@@ -608,9 +610,9 @@
     "home": true
    },
    "gamesLeft": 21,
-   "projW": 23.5,
-   "projL": 8.5,
-   "projPts": 38.6,
+   "projW": 23.6,
+   "projL": 8.4,
+   "projPts": 38.8,
    "owners": 3,
    "ptsPerDollar": 0.37
   },
@@ -636,9 +638,9 @@
     "home": false
    },
    "gamesLeft": 21,
-   "projW": 24,
-   "projL": 8,
-   "projPts": 40.1,
+   "projW": 24.1,
+   "projL": 7.9,
+   "projPts": 40.4,
    "owners": 2,
    "ptsPerDollar": 0.3
   },
@@ -664,9 +666,9 @@
     "home": true
    },
    "gamesLeft": 21,
-   "projW": 24.2,
-   "projL": 7.8,
-   "projPts": 40.6,
+   "projW": 24.1,
+   "projL": 7.9,
+   "projPts": 40.4,
    "owners": 2,
    "ptsPerDollar": 0.46
   },
@@ -692,9 +694,9 @@
     "home": false
    },
    "gamesLeft": 20,
-   "projW": 27.3,
-   "projL": 4.7,
-   "projPts": 50,
+   "projW": 26.7,
+   "projL": 5.3,
+   "projPts": 48,
    "owners": 3,
    "ptsPerDollar": 0.66
   },
@@ -720,9 +722,9 @@
     "home": true
    },
    "gamesLeft": 20,
-   "projW": 21.7,
-   "projL": 10.3,
-   "projPts": 33.2,
+   "projW": 21.2,
+   "projL": 10.8,
+   "projPts": 31.7,
    "owners": 1,
    "ptsPerDollar": 0.47
   },
@@ -748,9 +750,9 @@
     "home": true
    },
    "gamesLeft": 19,
-   "projW": 23.6,
-   "projL": 7.4,
-   "projPts": 39.9,
+   "projW": 24,
+   "projL": 7,
+   "projPts": 40.9,
    "owners": 2,
    "ptsPerDollar": 0.7
   },
@@ -776,9 +778,9 @@
     "home": true
    },
    "gamesLeft": 20,
-   "projW": 21.6,
-   "projL": 10.4,
-   "projPts": 32.9,
+   "projW": 21.1,
+   "projL": 10.9,
+   "projPts": 31.2,
    "owners": 1,
    "ptsPerDollar": 0.43
   },
@@ -804,9 +806,9 @@
     "home": false
    },
    "gamesLeft": 21,
-   "projW": 19.2,
-   "projL": 12.8,
-   "projPts": 25.6,
+   "projW": 19.3,
+   "projL": 12.7,
+   "projPts": 25.8,
    "owners": 1,
    "ptsPerDollar": 0.5
   },
@@ -832,9 +834,9 @@
     "home": false
    },
    "gamesLeft": 20,
-   "projW": 22.3,
-   "projL": 8.7,
-   "projPts": 36,
+   "projW": 22.2,
+   "projL": 8.8,
+   "projPts": 35.6,
    "owners": 7,
    "ptsPerDollar": 0.42
   },
@@ -860,9 +862,9 @@
     "home": true
    },
    "gamesLeft": 20,
-   "projW": 23.9,
-   "projL": 8.1,
-   "projPts": 39.8,
+   "projW": 23.7,
+   "projL": 8.3,
+   "projPts": 39,
    "owners": 5,
    "ptsPerDollar": 0.75
   },
@@ -888,9 +890,9 @@
     "home": true
    },
    "gamesLeft": 19,
-   "projW": 25.5,
-   "projL": 6.5,
-   "projPts": 44.6,
+   "projW": 25.7,
+   "projL": 6.3,
+   "projPts": 45.1,
    "owners": 1,
    "ptsPerDollar": 0.77
   },
@@ -916,9 +918,9 @@
     "home": false
    },
    "gamesLeft": 21,
-   "projW": 22.4,
-   "projL": 9.6,
-   "projPts": 35.2,
+   "projW": 23.3,
+   "projL": 8.7,
+   "projPts": 38,
    "owners": 3,
    "ptsPerDollar": 0.65
   },
@@ -944,9 +946,9 @@
     "home": false
    },
    "gamesLeft": 20,
-   "projW": 22.5,
-   "projL": 8.5,
-   "projPts": 36.5,
+   "projW": 22.8,
+   "projL": 8.2,
+   "projPts": 37.4,
    "owners": 1,
    "ptsPerDollar": 0.8
   },
@@ -972,9 +974,9 @@
     "home": false
    },
    "gamesLeft": 21,
-   "projW": 24.4,
-   "projL": 7.6,
-   "projPts": 41.3,
+   "projW": 24.2,
+   "projL": 7.8,
+   "projPts": 40.5,
    "owners": 1,
    "ptsPerDollar": 0.8
   },
@@ -1000,9 +1002,9 @@
     "home": true
    },
    "gamesLeft": 20,
-   "projW": 17.5,
-   "projL": 14.5,
-   "projPts": 20.4,
+   "projW": 17.4,
+   "projL": 14.6,
+   "projPts": 20.3,
    "owners": 5,
    "ptsPerDollar": 0.47
   },
@@ -1028,9 +1030,9 @@
     "home": false
    },
    "gamesLeft": 20,
-   "projW": 18.4,
-   "projL": 13.6,
-   "projPts": 23.1,
+   "projW": 18.8,
+   "projL": 13.2,
+   "projPts": 24.5,
    "owners": 1,
    "ptsPerDollar": 0.67
   },
@@ -1056,9 +1058,9 @@
     "home": true
    },
    "gamesLeft": 21,
-   "projW": 26.9,
-   "projL": 5.1,
-   "projPts": 48.6,
+   "projW": 27.1,
+   "projL": 4.9,
+   "projPts": 49.4,
    "owners": 3,
    "ptsPerDollar": 2
   },
@@ -1084,9 +1086,9 @@
     "home": true
    },
    "gamesLeft": 21,
-   "projW": 17.8,
-   "projL": 14.2,
-   "projPts": 21.4,
+   "projW": 17.6,
+   "projL": 14.4,
+   "projPts": 20.8,
    "owners": 3,
    "ptsPerDollar": 1.44
   },
@@ -1112,9 +1114,9 @@
     "home": true
    },
    "gamesLeft": 21,
-   "projW": 25.2,
-   "projL": 6.8,
-   "projPts": 43.5,
+   "projW": 25.3,
+   "projL": 6.7,
+   "projPts": 43.9,
    "owners": 2,
    "ptsPerDollar": 2.38
   },
@@ -1140,9 +1142,9 @@
     "home": false
    },
    "gamesLeft": 20,
-   "projW": 22.2,
-   "projL": 9.8,
-   "projPts": 34.5,
+   "projW": 22.9,
+   "projL": 9.1,
+   "projPts": 36.6,
    "owners": 3,
    "ptsPerDollar": 2.57
   },
@@ -1168,9 +1170,9 @@
     "home": true
    },
    "gamesLeft": 20,
-   "projW": 15.6,
-   "projL": 16.4,
-   "projPts": 14.7,
+   "projW": 16.5,
+   "projL": 15.5,
+   "projPts": 17.6,
    "owners": 5,
    "ptsPerDollar": 1
   },
@@ -1179,9 +1181,9 @@
    "conf": "B10",
    "salary": 5,
    "espnId": 158,
-   "w": 10,
+   "w": 11,
    "l": 1,
-   "regPts": 19,
+   "regPts": 21,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -1191,16 +1193,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-18T00:00Z",
-    "opp": "Mount St Marys",
+    "date": "2026-12-20T21:00Z",
+    "opp": "FDU",
     "home": true
    },
-   "gamesLeft": 21,
-   "projW": 25,
-   "projL": 7,
-   "projPts": 43,
+   "gamesLeft": 20,
+   "projW": 25.8,
+   "projL": 6.2,
+   "projPts": 45.5,
    "owners": 1,
-   "ptsPerDollar": 3.8
+   "ptsPerDollar": 4.2
   },
   {
    "name": "North Carolina",
@@ -1224,9 +1226,9 @@
     "home": false
    },
    "gamesLeft": 21,
-   "projW": 18.2,
-   "projL": 13.8,
-   "projPts": 22.7,
+   "projW": 18.4,
+   "projL": 13.6,
+   "projPts": 23.2,
    "owners": 2,
    "ptsPerDollar": 4.33
   },
@@ -1252,9 +1254,9 @@
     "home": false
    },
    "gamesLeft": 21,
-   "projW": 17.6,
-   "projL": 14.4,
-   "projPts": 20.8,
+   "projW": 17.8,
+   "projL": 14.2,
+   "projPts": 21.5,
    "owners": 1,
    "ptsPerDollar": 4.33
   },
@@ -1263,9 +1265,9 @@
    "conf": "SEC",
    "salary": 3,
    "espnId": 245,
-   "w": 10,
+   "w": 11,
    "l": 1,
-   "regPts": 19,
+   "regPts": 21,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -1275,16 +1277,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-18T00:00Z",
-    "opp": "Holy Cross",
+    "date": "2026-12-21T19:00Z",
+    "opp": "North Florida",
     "home": true
    },
-   "gamesLeft": 21,
-   "projW": 22.6,
-   "projL": 9.4,
-   "projPts": 35.8,
+   "gamesLeft": 20,
+   "projW": 21.8,
+   "projL": 10.2,
+   "projPts": 33.4,
    "owners": 2,
-   "ptsPerDollar": 6.33
+   "ptsPerDollar": 7
   },
   {
    "name": "VCU",
@@ -1310,7 +1312,7 @@
    "gamesLeft": 20,
    "projW": 24.7,
    "projL": 6.3,
-   "projPts": 43,
+   "projPts": 43.1,
    "owners": 3,
    "ptsPerDollar": 8
   },
@@ -1336,9 +1338,9 @@
     "home": true
    },
    "gamesLeft": 20,
-   "projW": 23.6,
-   "projL": 8.4,
-   "projPts": 38.7,
+   "projW": 23.7,
+   "projL": 8.3,
+   "projPts": 39.1,
    "owners": 3,
    "ptsPerDollar": 6
   },
@@ -1364,9 +1366,9 @@
     "home": false
    },
    "gamesLeft": 21,
-   "projW": 26.5,
-   "projL": 5.5,
-   "projPts": 47.4,
+   "projW": 26.7,
+   "projL": 5.3,
+   "projPts": 48.1,
    "owners": 4,
    "ptsPerDollar": 9.5
   },
@@ -1392,9 +1394,9 @@
     "home": false
    },
    "gamesLeft": 21,
-   "projW": 14.4,
-   "projL": 17.6,
-   "projPts": 11.3,
+   "projW": 14.5,
+   "projL": 17.5,
+   "projPts": 11.4,
    "owners": 2,
    "ptsPerDollar": 3.5
   },
@@ -1420,9 +1422,9 @@
     "home": true
    },
    "gamesLeft": 20,
-   "projW": 19.7,
-   "projL": 12.3,
-   "projPts": 27,
+   "projW": 19.8,
+   "projL": 12.2,
+   "projPts": 27.4,
    "owners": 1,
    "ptsPerDollar": 7.5
   },
@@ -1448,9 +1450,9 @@
     "home": true
    },
    "gamesLeft": 20,
-   "projW": 14.3,
-   "projL": 17.7,
-   "projPts": 10.8,
+   "projW": 14.7,
+   "projL": 17.3,
+   "projPts": 12,
    "owners": 1,
    "ptsPerDollar": 3
   },
@@ -1476,9 +1478,9 @@
     "home": true
    },
    "gamesLeft": 21,
-   "projW": 22.6,
-   "projL": 9.4,
-   "projPts": 35.8,
+   "projW": 22.4,
+   "projL": 9.6,
+   "projPts": 35.1,
    "owners": 1,
    "ptsPerDollar": 9.5
   },
@@ -1504,9 +1506,9 @@
     "home": false
    },
    "gamesLeft": 21,
-   "projW": 27.3,
-   "projL": 4.7,
-   "projPts": 49.8,
+   "projW": 27.5,
+   "projL": 4.5,
+   "projPts": 50.5,
    "owners": 2,
    "ptsPerDollar": 9.5
   },
@@ -1532,9 +1534,9 @@
     "home": true
    },
    "gamesLeft": 20,
-   "projW": 25.9,
-   "projL": 6.1,
-   "projPts": 45.7,
+   "projW": 25.4,
+   "projL": 6.6,
+   "projPts": 44.1,
    "owners": 1,
    "ptsPerDollar": 12
   },
@@ -1560,9 +1562,9 @@
     "home": false
    },
    "gamesLeft": 20,
-   "projW": 19.8,
-   "projL": 12.2,
-   "projPts": 27.3,
+   "projW": 20.1,
+   "projL": 11.9,
+   "projPts": 28.3,
    "owners": 1,
    "ptsPerDollar": 7.5
   },
@@ -1588,9 +1590,9 @@
     "home": true
    },
    "gamesLeft": 21,
-   "projW": 21,
-   "projL": 11,
-   "projPts": 31,
+   "projW": 21.1,
+   "projL": 10.9,
+   "projPts": 31.4,
    "owners": 1,
    "ptsPerDollar": 8
   },
@@ -1616,9 +1618,9 @@
     "home": false
    },
    "gamesLeft": 19,
-   "projW": 20.9,
-   "projL": 11.1,
-   "projPts": 30.7,
+   "projW": 20.3,
+   "projL": 11.7,
+   "projPts": 28.8,
    "owners": 1,
    "ptsPerDollar": 5.5
   },
@@ -1644,9 +1646,9 @@
     "home": false
    },
    "gamesLeft": 19,
-   "projW": 30.3,
-   "projL": 1.7,
-   "projPts": 58.9,
+   "projW": 30.4,
+   "projL": 1.6,
+   "projPts": 59.2,
    "owners": 8,
    "ptsPerDollar": 26
   },
@@ -1672,9 +1674,9 @@
     "home": false
    },
    "gamesLeft": 20,
-   "projW": 23.5,
-   "projL": 7.5,
-   "projPts": 39.5,
+   "projW": 24.3,
+   "projL": 6.7,
+   "projPts": 41.9,
    "owners": 2,
    "ptsPerDollar": 16
   },
@@ -1700,9 +1702,9 @@
     "home": false
    },
    "gamesLeft": 22,
-   "projW": 23.7,
-   "projL": 8.3,
-   "projPts": 39.1,
+   "projW": 23.5,
+   "projL": 8.5,
+   "projPts": 38.5,
    "owners": 2,
    "ptsPerDollar": 14
   },
@@ -1728,9 +1730,9 @@
     "home": false
    },
    "gamesLeft": 20,
-   "projW": 14.5,
-   "projL": 17.5,
-   "projPts": 11.4,
+   "projW": 14.6,
+   "projL": 17.4,
+   "projPts": 11.8,
    "owners": 1,
    "ptsPerDollar": 6
   },
@@ -1756,9 +1758,9 @@
     "home": true
    },
    "gamesLeft": 20,
-   "projW": 16.3,
-   "projL": 15.7,
-   "projPts": 16.9,
+   "projW": 16.9,
+   "projL": 15.1,
+   "projPts": 18.6,
    "owners": 1,
    "ptsPerDollar": 12
   },
@@ -1767,9 +1769,9 @@
    "conf": "SEC",
    "salary": 1,
    "espnId": 201,
-   "w": 7,
+   "w": 8,
    "l": 4,
-   "regPts": 10,
+   "regPts": 12,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -1779,16 +1781,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-18T02:00Z",
-    "opp": "Jackson St",
-    "home": true
+    "date": "2026-12-23T01:30Z",
+    "opp": "SMU",
+    "home": false
    },
-   "gamesLeft": 21,
-   "projW": 15.1,
-   "projL": 16.9,
-   "projPts": 13.2,
+   "gamesLeft": 20,
+   "projW": 15.9,
+   "projL": 16.1,
+   "projPts": 15.7,
    "owners": 1,
-   "ptsPerDollar": 10
+   "ptsPerDollar": 12
   }
  ],
  "history": {
@@ -1838,7 +1840,8 @@
    "2026-12-13",
    "2026-12-14",
    "2026-12-15",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ],
   "pts": {
    "Rich K.": [
@@ -1887,6 +1890,7 @@
     79,
     79,
     83,
+    85,
     85
    ],
    "Matt W.": [
@@ -1934,6 +1938,7 @@
     77,
     77,
     77,
+    79,
     79,
     79
    ],
@@ -1983,7 +1988,8 @@
     61,
     61,
     65,
-    65
+    65,
+    67
    ],
    "Tyler B.": [
     0,
@@ -2030,6 +2036,7 @@
     76,
     75,
     75,
+    81,
     81,
     81
    ],
@@ -2079,6 +2086,7 @@
     63,
     63,
     63,
+    65,
     65
    ],
    "John S.": [
@@ -2127,7 +2135,8 @@
     72,
     74,
     76,
-    76
+    76,
+    80
    ],
    "Kyle S.": [
     2,
@@ -2175,7 +2184,8 @@
     90,
     92,
     96,
-    96
+    96,
+    98
    ],
    "Tom B.": [
     0,
@@ -2223,6 +2233,7 @@
     88,
     88,
     90,
+    90,
     90
    ],
    "Sarge M.": [
@@ -2268,6 +2279,7 @@
     86,
     86,
     89,
+    90,
     90,
     90,
     90,
@@ -2319,6 +2331,7 @@
     90,
     90,
     92,
+    92,
     92
    ],
    "Walt S.": [
@@ -2367,6 +2380,7 @@
     65,
     65,
     71,
+    73,
     73
    ],
    "Andrew S.": [
@@ -2414,6 +2428,7 @@
     88,
     90,
     90,
+    92,
     92,
     92
    ],
@@ -2463,7 +2478,8 @@
     86,
     86,
     88,
-    88
+    88,
+    90
    ],
    "Lucas V.": [
     2,
@@ -2510,6 +2526,7 @@
     83,
     85,
     87,
+    91,
     91,
     91
    ],
@@ -2559,6 +2576,7 @@
     92,
     91,
     93,
+    93,
     93
    ],
    "Jack S.": [
@@ -2607,6 +2625,7 @@
     85,
     85,
     87,
+    89,
     89
    ],
    "Rob W.": [
@@ -2655,7 +2674,8 @@
     95,
     95,
     99,
-    99
+    99,
+    103
    ],
    "Dan H.": [
     2,
@@ -2703,7 +2723,8 @@
     83,
     83,
     89,
-    89
+    89,
+    91
    ]
   },
   "rank": {
@@ -2749,6 +2770,7 @@
     11,
     11,
     11,
+    12,
     12,
     12,
     12,
@@ -2801,7 +2823,8 @@
     13,
     13,
     14,
-    14
+    14,
+    15
    ],
    "Jack D.": [
     9,
@@ -2848,6 +2871,7 @@
     18,
     18,
     18,
+    17,
     17,
     17
    ],
@@ -2897,6 +2921,7 @@
     14,
     14,
     13,
+    13,
     13
    ],
    "Pete H.": [
@@ -2945,7 +2970,8 @@
     17,
     17,
     18,
-    17
+    17,
+    18
    ],
    "John S.": [
     9,
@@ -2993,7 +3019,8 @@
     15,
     15,
     15,
-    15
+    15,
+    14
    ],
    "Kyle S.": [
     1,
@@ -3039,6 +3066,7 @@
     4,
     5,
     3,
+    2,
     2,
     2,
     2
@@ -3089,7 +3117,8 @@
     7,
     7,
     7,
-    7
+    7,
+    8
    ],
    "Sarge M.": [
     9,
@@ -3137,7 +3166,8 @@
     3,
     4,
     7,
-    7
+    7,
+    8
    ],
    "Matt C.": [
     9,
@@ -3185,6 +3215,7 @@
     3,
     4,
     4,
+    4,
     4
    ],
    "Walt S.": [
@@ -3229,6 +3260,7 @@
     18,
     18,
     18,
+    16,
     16,
     16,
     16,
@@ -3281,6 +3313,7 @@
     3,
     4,
     4,
+    4,
     4
    ],
    "Lilly V.": [
@@ -3329,7 +3362,8 @@
     8,
     9,
     10,
-    11
+    11,
+    8
    ],
    "Lucas V.": [
     1,
@@ -3377,6 +3411,7 @@
     9,
     8,
     6,
+    6,
     6
    ],
    "Dan V.": [
@@ -3423,6 +3458,7 @@
     1,
     2,
     2,
+    3,
     3,
     3,
     3
@@ -3473,7 +3509,8 @@
     9,
     10,
     11,
-    9
+    9,
+    11
    ],
    "Rob W.": [
     1,
@@ -3517,6 +3554,7 @@
     2,
     2,
     2,
+    1,
     1,
     1,
     1,
@@ -3569,29 +3607,38 @@
     11,
     11,
     9,
-    9
+    9,
+    6
    ]
   }
  },
  "badges": {
-  "from": "2026-12-09",
-  "to": "2026-12-16",
+  "from": "2026-12-10",
+  "to": "2026-12-17",
   "leader": [
    {
     "name": "Rob W.",
-    "value": 99
+    "value": 103
    }
   ],
   "hot": [
    {
-    "name": "Walt S.",
-    "value": 17
+    "name": "Kyle S.",
+    "value": 16
+   },
+   {
+    "name": "Rob W.",
+    "value": 16
+   },
+   {
+    "name": "Dan H.",
+    "value": 16
    }
   ],
   "mover": [
    {
-    "name": "Kyle S.",
-    "value": 4
+    "name": "Dan H.",
+    "value": 5
    }
   ]
  },
