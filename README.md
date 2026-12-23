@@ -9,6 +9,7 @@ from ESPN. Nothing needs to be running on your computer.
 
 - Every day at about 6:15 am Eastern, GitHub runs `tools/update.js`. It downloads every drafted team's games from ESPN, scores the pool and saves the result in `data/standings.json`. Then it republishes the page.
 - Projections (projected points, finish and record) use ESPN's Matchup Predictor (BPI) win odds for every remaining game, saved in `data/odds.json`. If ESPN's odds are unavailable, scores still update and the projection columns just disappear until they're back.
+- **6:00 am Central wake-up call:** GitHub's own schedule often runs hours late, so a small job on Cloudflare (`cbb-pool-wakeup`, in your Cloudflare account under Workers & Pages) tells GitHub to start the update at exactly 6:00 am Central every day. It uses a GitHub key saved there as the secret `GH_TOKEN`, which **expires May 1, 2027**. If mornings ever stop updating before then, check that the key is still there; after the season, nothing needs doing.
 - The page shows **Updated <date and time>** at the top. That is the last time ESPN was checked successfully.
 
 ## Update right now

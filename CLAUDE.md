@@ -24,6 +24,8 @@ College basketball salary-cap pool (2026-27, 18 entries × $25). The owner is no
 
 - Motion (owner's picks Nov 29): `js/motion.js` + "Motion" section of style.css. Cascade cards (0.7 s, 90 ms stagger), gold pill glides under the selected tab (small settle only: a big overshoot once landed on the wrong tab), gold split-flap text on #t-reg/#t-tour/#t-entries/#t-pot, .wb-who/.wb-val, .g-score (on change); the points chart stays plain (owner, Nov 30) and shows "pts · N gm left" ("games left" does not fit on phones; hidden under 340px wide). Flip text shrinks to fit its box (`data-fit`). Nothing moves sideways (sideways motion made phone browsers shift the fixed tab bar). Reduced-motion phones get none of it. Flipped elements keep their text in `data-sf-text` + a screen-reader span.
 
+- 6 am wake-up call (Dec 23): GitHub's free schedules ran 5-17 h late from Nov 24 on, so a Cloudflare Worker `cbb-pool-wakeup` (owner's Cloudflare account, crons `0 11 * * *` + `0 12 * * *`, acts only when it is 6 am in America/Chicago, so DST is handled) POSTs GitHub's workflow_dispatch for update.yml. Secret `GH_TOKEN` = owner's fine-grained GitHub key (cbb-pool only, Actions read+write), **expires May 1, 2027**; the owner made it and saved it in Cloudflare (never in chat or the repo). Retries 3x, 60 s apart. Tested Dec 23 (two runs, both published). Cloudflare cron changes take up to ~15 min to start firing. The GitHub crons stay as backup.
+
 ## Working rules (owner's standing rules)
 - **Before building anything, give the owner the plan and wait for a go-ahead.**
 - **Whenever images or styles are added or changed, offer three different options to choose from** (with a quick preview/description of each) before building.
