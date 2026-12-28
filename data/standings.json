@@ -1,7 +1,7 @@
 {
  "title": "College Hoops Salary-Cap Pool",
  "season": "2026-27",
- "checkedAt": "2026-12-27T19:12:14.572Z",
+ "checkedAt": "2026-12-28T12:01:11.090Z",
  "entryFee": 25,
  "pot": {
   "total": 450,
@@ -16,7 +16,7 @@
  },
  "tournamentStarted": false,
  "projections": "ESPN Matchup Predictor (BPI)",
- "gamesPlayed": 595,
+ "gamesPlayed": 596,
  "entries": [
   {
    "name": "Rich K.",
@@ -41,9 +41,9 @@
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 1,
-   "gained": 2,
-   "since": "2026-12-22",
+   "move": 0,
+   "gained": 0,
+   "since": "2026-12-23",
    "badges": []
   },
   {
@@ -60,18 +60,18 @@
     "Gonzaga"
    ],
    "salary": 101,
-   "regPts": 91,
+   "regPts": 93,
    "tourPts": 0,
-   "gamesLeft": 114,
-   "projRegPts": 210.5,
+   "gamesLeft": 113,
+   "projRegPts": 210.3,
    "projRank": 8,
    "regRank": 14,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 0,
-   "since": "2026-12-22",
+   "gained": 2,
+   "since": "2026-12-23",
    "badges": []
   },
   {
@@ -99,7 +99,7 @@
    "tourPayout": 8.33,
    "move": 0,
    "gained": 0,
-   "since": "2026-12-22",
+   "since": "2026-12-23",
    "badges": []
   },
   {
@@ -127,7 +127,7 @@
    "tourPayout": 8.33,
    "move": 0,
    "gained": 0,
-   "since": "2026-12-22",
+   "since": "2026-12-23",
    "badges": []
   },
   {
@@ -155,7 +155,7 @@
    "tourPayout": 8.33,
    "move": 0,
    "gained": 0,
-   "since": "2026-12-22",
+   "since": "2026-12-23",
    "badges": []
   },
   {
@@ -183,7 +183,7 @@
    "tourPayout": 8.33,
    "move": 0,
    "gained": 0,
-   "since": "2026-12-22",
+   "since": "2026-12-23",
    "badges": []
   },
   {
@@ -211,7 +211,7 @@
    "tourPayout": 8.33,
    "move": 0,
    "gained": 0,
-   "since": "2026-12-22",
+   "since": "2026-12-23",
    "badges": []
   },
   {
@@ -233,13 +233,13 @@
    "gamesLeft": 111,
    "projRegPts": 190.8,
    "projRank": 12,
-   "regRank": 5,
+   "regRank": 6,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": -1,
    "gained": 0,
-   "since": "2026-12-22",
+   "since": "2026-12-23",
    "badges": []
   },
   {
@@ -261,13 +261,13 @@
    "gamesLeft": 113,
    "projRegPts": 216.9,
    "projRank": 7,
-   "regRank": 5,
+   "regRank": 6,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 1,
-   "gained": 2,
-   "since": "2026-12-22",
+   "move": -1,
+   "gained": 0,
+   "since": "2026-12-23",
    "badges": []
   },
   {
@@ -293,9 +293,9 @@
    "tourRank": 1,
    "regPayout": 200,
    "tourPayout": 8.33,
-   "move": 1,
-   "gained": 2,
-   "since": "2026-12-22",
+   "move": 0,
+   "gained": 0,
+   "since": "2026-12-23",
    "badges": [
     "leader",
     "hot",
@@ -316,10 +316,10 @@
     "Purdue"
    ],
    "salary": 92,
-   "regPts": 83,
+   "regPts": 85,
    "tourPts": 0,
-   "gamesLeft": 111,
-   "projRegPts": 172.3,
+   "gamesLeft": 110,
+   "projRegPts": 172.1,
    "projRank": 16,
    "regRank": 16,
    "tourRank": 1,
@@ -327,7 +327,7 @@
    "tourPayout": 8.33,
    "move": 0,
    "gained": 2,
-   "since": "2026-12-22",
+   "since": "2026-12-23",
    "badges": []
   },
   {
@@ -353,10 +353,12 @@
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 1,
-   "gained": 2,
-   "since": "2026-12-22",
-   "badges": []
+   "move": 0,
+   "gained": 0,
+   "since": "2026-12-23",
+   "badges": [
+    "mover"
+   ]
   },
   {
    "name": "Lilly V.",
@@ -383,7 +385,7 @@
    "tourPayout": 8.33,
    "move": 0,
    "gained": 0,
-   "since": "2026-12-22",
+   "since": "2026-12-23",
    "badges": []
   },
   {
@@ -400,18 +402,18 @@
     "Gonzaga"
    ],
    "salary": 99,
-   "regPts": 104,
+   "regPts": 106,
    "tourPts": 0,
-   "gamesLeft": 111,
-   "projRegPts": 236.2,
+   "gamesLeft": 110,
+   "projRegPts": 236,
    "projRank": 4,
-   "regRank": 8,
+   "regRank": 4,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": -1,
+   "move": 4,
    "gained": 2,
-   "since": "2026-12-22",
+   "since": "2026-12-23",
    "badges": []
   },
   {
@@ -433,13 +435,13 @@
    "gamesLeft": 110,
    "projRegPts": 238.1,
    "projRank": 3,
-   "regRank": 5,
+   "regRank": 6,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 3,
-   "gained": 4,
-   "since": "2026-12-22",
+   "move": -1,
+   "gained": 0,
+   "since": "2026-12-23",
    "badges": []
   },
   {
@@ -465,9 +467,9 @@
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": -1,
+   "move": 0,
    "gained": 0,
-   "since": "2026-12-22",
+   "since": "2026-12-23",
    "badges": []
   },
   {
@@ -493,9 +495,9 @@
    "tourRank": 1,
    "regPayout": 100,
    "tourPayout": 8.33,
-   "move": -1,
+   "move": 0,
    "gained": 0,
-   "since": "2026-12-22",
+   "since": "2026-12-23",
    "badges": []
   },
   {
@@ -521,9 +523,9 @@
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": -1,
+   "move": 0,
    "gained": 0,
-   "since": "2026-12-22",
+   "since": "2026-12-23",
    "badges": []
   }
  ],
@@ -1317,9 +1319,9 @@
    "conf": "A10",
    "salary": 2,
    "espnId": 139,
-   "w": 9,
+   "w": 10,
    "l": 4,
-   "regPts": 14,
+   "regPts": 16,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -1329,16 +1331,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-27T20:00Z",
-    "opp": "Missouri Bapt",
-    "home": true
+    "date": "2026-12-31T00:00Z",
+    "opp": "Fordham",
+    "home": false
    },
-   "gamesLeft": 19,
-   "projW": 23.4,
-   "projL": 8.6,
-   "projPts": 38.1,
+   "gamesLeft": 18,
+   "projW": 23.3,
+   "projL": 8.7,
+   "projPts": 37.9,
    "owners": 3,
-   "ptsPerDollar": 7
+   "ptsPerDollar": 8
   },
   {
    "name": "Grand Canyon",
@@ -1843,7 +1845,8 @@
    "2026-12-20",
    "2026-12-21",
    "2026-12-22",
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-27"
   ],
   "pts": {
    "Rich K.": [
@@ -1899,6 +1902,7 @@
     89,
     93,
     95,
+    97,
     97
    ],
    "Matt W.": [
@@ -1954,7 +1958,8 @@
     83,
     89,
     91,
-    91
+    91,
+    93
    ],
    "Jack D.": [
     0,
@@ -2008,6 +2013,7 @@
     70,
     70,
     74,
+    77,
     77,
     77
    ],
@@ -2064,6 +2070,7 @@
     85,
     89,
     90,
+    90,
     90
    ],
    "Pete H.": [
@@ -2118,6 +2125,7 @@
     69,
     71,
     75,
+    79,
     79,
     79
    ],
@@ -2174,6 +2182,7 @@
     86,
     92,
     94,
+    94,
     94
    ],
    "Kyle S.": [
@@ -2228,6 +2237,7 @@
     98,
     100,
     106,
+    108,
     108,
     108
    ],
@@ -2284,6 +2294,7 @@
     97,
     97,
     105,
+    105,
     105
    ],
    "Sarge M.": [
@@ -2339,6 +2350,7 @@
     100,
     99,
     103,
+    105,
     105
    ],
    "Matt C.": [
@@ -2394,6 +2406,7 @@
     99,
     105,
     109,
+    111,
     111
    ],
    "Walt S.": [
@@ -2449,7 +2462,8 @@
     77,
     79,
     81,
-    83
+    83,
+    85
    ],
    "Andrew S.": [
     2,
@@ -2504,6 +2518,7 @@
     96,
     100,
     104,
+    106,
     106
    ],
    "Lilly V.": [
@@ -2558,6 +2573,7 @@
     90,
     92,
     97,
+    99,
     99,
     99
    ],
@@ -2614,7 +2630,8 @@
     98,
     102,
     102,
-    104
+    104,
+    106
    ],
    "Dan V.": [
     2,
@@ -2669,6 +2686,7 @@
     95,
     99,
     101,
+    105,
     105
    ],
    "Jack S.": [
@@ -2722,6 +2740,7 @@
     88,
     88,
     92,
+    95,
     95,
     95,
     95
@@ -2779,6 +2798,7 @@
     103,
     108,
     110,
+    110,
     110
    ],
    "Dan H.": [
@@ -2833,6 +2853,7 @@
     89,
     91,
     95,
+    96,
     96,
     96
    ]
@@ -2891,6 +2912,7 @@
     12,
     12,
     11,
+    10,
     10
    ],
    "Matt W.": [
@@ -2946,6 +2968,7 @@
     15,
     14,
     14,
+    14,
     14
    ],
    "Jack D.": [
@@ -2998,6 +3021,7 @@
     17,
     17,
     17,
+    18,
     18,
     18,
     18,
@@ -3056,6 +3080,7 @@
     14,
     14,
     15,
+    15,
     15
    ],
    "Pete H.": [
@@ -3111,6 +3136,7 @@
     17,
     17,
     17,
+    17,
     17
    ],
    "John S.": [
@@ -3161,6 +3187,7 @@
     15,
     15,
     14,
+    13,
     13,
     13,
     13,
@@ -3221,6 +3248,7 @@
     2,
     2,
     3,
+    3,
     3
    ],
    "Tom B.": [
@@ -3276,7 +3304,8 @@
     6,
     8,
     4,
-    5
+    5,
+    6
    ],
    "Sarge M.": [
     9,
@@ -3331,7 +3360,8 @@
     2,
     6,
     6,
-    5
+    5,
+    6
    ],
    "Matt C.": [
     9,
@@ -3386,6 +3416,7 @@
     4,
     3,
     2,
+    1,
     1
    ],
    "Walt S.": [
@@ -3430,6 +3461,7 @@
     18,
     18,
     18,
+    16,
     16,
     16,
     16,
@@ -3496,6 +3528,7 @@
     7,
     5,
     5,
+    4,
     4
    ],
    "Lilly V.": [
@@ -3550,6 +3583,7 @@
     9,
     9,
     8,
+    9,
     9,
     9
    ],
@@ -3606,7 +3640,8 @@
     5,
     4,
     7,
-    8
+    8,
+    4
    ],
    "Dan V.": [
     1,
@@ -3661,7 +3696,8 @@
     8,
     6,
     8,
-    5
+    5,
+    6
    ],
    "Jack S.": [
     1,
@@ -3716,6 +3752,7 @@
     9,
     10,
     11,
+    12,
     12
    ],
    "Rob W.": [
@@ -3771,6 +3808,7 @@
     1,
     1,
     1,
+    2,
     2
    ],
    "Dan H.": [
@@ -3826,13 +3864,14 @@
     11,
     10,
     10,
+    11,
     11
    ]
   }
  },
  "badges": {
-  "from": "2026-12-16",
-  "to": "2026-12-23",
+  "from": "2026-12-20",
+  "to": "2026-12-27",
   "leader": [
    {
     "name": "Matt C.",
@@ -3842,12 +3881,16 @@
   "hot": [
    {
     "name": "Matt C.",
-    "value": 19
+    "value": 12
    }
   ],
   "mover": [
    {
     "name": "Matt C.",
+    "value": 3
+   },
+   {
+    "name": "Andrew S.",
     "value": 3
    }
   ]
