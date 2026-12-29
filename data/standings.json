@@ -1,7 +1,7 @@
 {
  "title": "College Hoops Salary-Cap Pool",
  "season": "2026-27",
- "checkedAt": "2026-12-29T18:54:18.050Z",
+ "checkedAt": "2026-12-29T21:36:59.118Z",
  "entryFee": 25,
  "pot": {
   "total": 450,
@@ -16,7 +16,7 @@
  },
  "tournamentStarted": false,
  "projections": "ESPN Matchup Predictor (BPI)",
- "gamesPlayed": 601,
+ "gamesPlayed": 604,
  "entries": [
   {
    "name": "Rich K.",
@@ -37,16 +37,14 @@
    "gamesLeft": 109,
    "projRegPts": 210.1,
    "projRank": 9,
-   "regRank": 10,
+   "regRank": 11,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
-   "gained": 2,
-   "since": "2026-12-27",
-   "badges": [
-    "mover"
-   ]
+   "move": -1,
+   "gained": 0,
+   "since": "2026-12-28",
+   "badges": []
   },
   {
    "name": "Matt W.",
@@ -71,9 +69,9 @@
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 1,
-   "gained": 2,
-   "since": "2026-12-27",
+   "move": 0,
+   "gained": 0,
+   "since": "2026-12-28",
    "badges": []
   },
   {
@@ -100,8 +98,8 @@
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 2,
-   "since": "2026-12-27",
+   "gained": 0,
+   "since": "2026-12-28",
    "badges": []
   },
   {
@@ -118,18 +116,18 @@
     "Michigan"
    ],
    "salary": 101,
-   "regPts": 92,
+   "regPts": 94,
    "tourPts": 0,
-   "gamesLeft": 111,
+   "gamesLeft": 110,
    "projRegPts": 176.8,
    "projRank": 15,
-   "regRank": 15,
+   "regRank": 14,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
+   "move": 1,
    "gained": 2,
-   "since": "2026-12-27",
+   "since": "2026-12-28",
    "badges": []
   },
   {
@@ -156,8 +154,8 @@
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 2,
-   "since": "2026-12-27",
+   "gained": 0,
+   "since": "2026-12-28",
    "badges": []
   },
   {
@@ -183,9 +181,9 @@
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": -1,
+   "move": 0,
    "gained": 0,
-   "since": "2026-12-27",
+   "since": "2026-12-28",
    "badges": []
   },
   {
@@ -212,8 +210,8 @@
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 2,
-   "since": "2026-12-27",
+   "gained": 0,
+   "since": "2026-12-28",
    "badges": []
   },
   {
@@ -230,22 +228,19 @@
     "Purdue"
    ],
    "salary": 101,
-   "regPts": 107,
+   "regPts": 109,
    "tourPts": 0,
-   "gamesLeft": 110,
-   "projRegPts": 190.6,
+   "gamesLeft": 109,
+   "projRegPts": 191.3,
    "projRank": 13,
-   "regRank": 6,
+   "regRank": 4,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
+   "move": 2,
    "gained": 2,
-   "since": "2026-12-27",
-   "badges": [
-    "hot",
-    "mover"
-   ]
+   "since": "2026-12-28",
+   "badges": []
   },
   {
    "name": "Sarge M.",
@@ -261,19 +256,22 @@
     "Gonzaga"
    ],
    "salary": 99,
-   "regPts": 107,
+   "regPts": 109,
    "tourPts": 0,
-   "gamesLeft": 112,
+   "gamesLeft": 111,
    "projRegPts": 216.9,
    "projRank": 7,
-   "regRank": 6,
+   "regRank": 4,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
+   "move": 2,
    "gained": 2,
-   "since": "2026-12-27",
-   "badges": []
+   "since": "2026-12-28",
+   "badges": [
+    "hot",
+    "mover"
+   ]
   },
   {
    "name": "Matt C.",
@@ -299,11 +297,10 @@
    "regPayout": 200,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 2,
-   "since": "2026-12-27",
+   "gained": 0,
+   "since": "2026-12-28",
    "badges": [
-    "leader",
-    "mover"
+    "leader"
    ]
   },
   {
@@ -331,7 +328,7 @@
    "tourPayout": 8.33,
    "move": 0,
    "gained": 0,
-   "since": "2026-12-27",
+   "since": "2026-12-28",
    "badges": []
   },
   {
@@ -353,13 +350,13 @@
    "gamesLeft": 110,
    "projRegPts": 195.3,
    "projRank": 11,
-   "regRank": 4,
+   "regRank": 6,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
-   "gained": 2,
-   "since": "2026-12-27",
+   "move": -2,
+   "gained": 0,
+   "since": "2026-12-28",
    "badges": []
   },
   {
@@ -381,13 +378,13 @@
    "gamesLeft": 113,
    "projRegPts": 205.9,
    "projRank": 10,
-   "regRank": 10,
+   "regRank": 11,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
    "move": -1,
    "gained": 0,
-   "since": "2026-12-27",
+   "since": "2026-12-28",
    "badges": []
   },
   {
@@ -409,14 +406,16 @@
    "gamesLeft": 109,
    "projRegPts": 236,
    "projRank": 4,
-   "regRank": 4,
+   "regRank": 6,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
-   "gained": 2,
-   "since": "2026-12-27",
-   "badges": []
+   "move": -2,
+   "gained": 0,
+   "since": "2026-12-28",
+   "badges": [
+    "hot"
+   ]
   },
   {
    "name": "Dan V.",
@@ -437,14 +436,16 @@
    "gamesLeft": 109,
    "projRegPts": 238.1,
    "projRank": 3,
-   "regRank": 6,
+   "regRank": 8,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
-   "gained": 2,
-   "since": "2026-12-27",
-   "badges": []
+   "move": -2,
+   "gained": 0,
+   "since": "2026-12-28",
+   "badges": [
+    "hot"
+   ]
   },
   {
    "name": "Jack S.",
@@ -460,19 +461,22 @@
     "Clemson"
    ],
    "salary": 101,
-   "regPts": 97,
+   "regPts": 101,
    "tourPts": 0,
-   "gamesLeft": 109,
-   "projRegPts": 190.7,
+   "gamesLeft": 106,
+   "projRegPts": 191.4,
    "projRank": 12,
-   "regRank": 12,
+   "regRank": 9,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 0,
-   "gained": 2,
-   "since": "2026-12-27",
-   "badges": []
+   "move": 3,
+   "gained": 4,
+   "since": "2026-12-28",
+   "badges": [
+    "hot",
+    "mover"
+   ]
   },
   {
    "name": "Rob W.",
@@ -498,8 +502,8 @@
    "regPayout": 100,
    "tourPayout": 8.33,
    "move": 0,
-   "gained": 2,
-   "since": "2026-12-27",
+   "gained": 0,
+   "since": "2026-12-28",
    "badges": []
   },
   {
@@ -521,13 +525,13 @@
    "gamesLeft": 109,
    "projRegPts": 218.8,
    "projRank": 5,
-   "regRank": 9,
+   "regRank": 10,
    "tourRank": 1,
    "regPayout": 0,
    "tourPayout": 8.33,
-   "move": 2,
-   "gained": 4,
-   "since": "2026-12-27",
+   "move": -1,
+   "gained": 0,
+   "since": "2026-12-28",
    "badges": []
   }
  ],
@@ -677,9 +681,9 @@
    "conf": "B12",
    "salary": 32,
    "espnId": 248,
-   "w": 12,
+   "w": 13,
    "l": 1,
-   "regPts": 23,
+   "regPts": 25,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -689,16 +693,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-29T19:00Z",
-    "opp": "Texas A&M-CC",
+    "date": "2027-01-03T01:00Z",
+    "opp": "TCU",
     "home": true
    },
-   "gamesLeft": 19,
+   "gamesLeft": 18,
    "projW": 26.8,
    "projL": 5.2,
    "projPts": 48.3,
    "owners": 3,
-   "ptsPerDollar": 0.72
+   "ptsPerDollar": 0.78
   },
   {
    "name": "Tennessee",
@@ -733,9 +737,9 @@
    "conf": "ACC",
    "salary": 30,
    "espnId": 258,
-   "w": 12,
+   "w": 13,
    "l": 1,
-   "regPts": 23,
+   "regPts": 25,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -745,16 +749,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-29T17:00Z",
-    "opp": "Clemson",
-    "home": false
+    "date": "2027-01-02T23:00Z",
+    "opp": "SMU",
+    "home": true
    },
-   "gamesLeft": 18,
-   "projW": 24.8,
-   "projL": 6.2,
-   "projPts": 43.5,
+   "gamesLeft": 17,
+   "projW": 25.1,
+   "projL": 5.9,
+   "projPts": 44.2,
    "owners": 2,
-   "ptsPerDollar": 0.77
+   "ptsPerDollar": 0.83
   },
   {
    "name": "Louisville",
@@ -1714,8 +1718,8 @@
    "salary": 1,
    "espnId": 228,
    "w": 7,
-   "l": 7,
-   "regPts": 7,
+   "l": 8,
+   "regPts": 6,
    "seed": null,
    "roundsWon": [],
    "seedPts": 0,
@@ -1725,16 +1729,16 @@
    "eliminated": false,
    "overridden": [],
    "next": {
-    "date": "2026-12-29T17:00Z",
-    "opp": "Virginia",
-    "home": true
+    "date": "2027-01-02T18:00Z",
+    "opp": "NC State",
+    "home": false
    },
-   "gamesLeft": 18,
-   "projW": 14.2,
-   "projL": 17.8,
-   "projPts": 10.5,
+   "gamesLeft": 17,
+   "projW": 13.9,
+   "projL": 18.1,
+   "projPts": 9.8,
    "owners": 1,
-   "ptsPerDollar": 7
+   "ptsPerDollar": 6
   },
   {
    "name": "Providence",
@@ -1849,7 +1853,8 @@
    "2026-12-22",
    "2026-12-23",
    "2026-12-27",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-29"
   ],
   "pts": {
    "Rich K.": [
@@ -1907,6 +1912,7 @@
     95,
     97,
     97,
+    99,
     99
    ],
    "Matt W.": [
@@ -1964,6 +1970,7 @@
     91,
     91,
     93,
+    95,
     95
    ],
    "Jack D.": [
@@ -2021,6 +2028,7 @@
     77,
     77,
     77,
+    79,
     79
    ],
    "Tyler B.": [
@@ -2078,7 +2086,8 @@
     90,
     90,
     90,
-    92
+    92,
+    94
    ],
    "Pete H.": [
     0,
@@ -2135,6 +2144,7 @@
     79,
     79,
     79,
+    81,
     81
    ],
    "John S.": [
@@ -2189,6 +2199,7 @@
     84,
     86,
     92,
+    94,
     94,
     94,
     94,
@@ -2249,6 +2260,7 @@
     108,
     108,
     108,
+    110,
     110
    ],
    "Tom B.": [
@@ -2306,7 +2318,8 @@
     105,
     105,
     105,
-    107
+    107,
+    109
    ],
    "Sarge M.": [
     0,
@@ -2363,7 +2376,8 @@
     103,
     105,
     105,
-    107
+    107,
+    109
    ],
    "Matt C.": [
     0,
@@ -2420,6 +2434,7 @@
     109,
     111,
     111,
+    113,
     113
    ],
    "Walt S.": [
@@ -2476,6 +2491,7 @@
     79,
     81,
     83,
+    85,
     85,
     85
    ],
@@ -2534,6 +2550,7 @@
     104,
     106,
     106,
+    108,
     108
    ],
    "Lilly V.": [
@@ -2588,6 +2605,7 @@
     90,
     92,
     97,
+    99,
     99,
     99,
     99,
@@ -2648,6 +2666,7 @@
     102,
     104,
     106,
+    108,
     108
    ],
    "Dan V.": [
@@ -2705,6 +2724,7 @@
     101,
     105,
     105,
+    107,
     107
    ],
    "Jack S.": [
@@ -2762,7 +2782,8 @@
     95,
     95,
     95,
-    97
+    97,
+    101
    ],
    "Rob W.": [
     2,
@@ -2819,6 +2840,7 @@
     110,
     110,
     110,
+    112,
     112
    ],
    "Dan H.": [
@@ -2876,6 +2898,7 @@
     96,
     96,
     96,
+    100,
     100
    ]
   },
@@ -2935,7 +2958,8 @@
     11,
     10,
     10,
-    10
+    10,
+    11
    ],
    "Matt W.": [
     9,
@@ -2992,6 +3016,7 @@
     14,
     14,
     14,
+    13,
     13
    ],
    "Jack D.": [
@@ -3044,6 +3069,7 @@
     17,
     17,
     17,
+    18,
     18,
     18,
     18,
@@ -3106,7 +3132,8 @@
     15,
     15,
     15,
-    15
+    15,
+    14
    ],
    "Pete H.": [
     9,
@@ -3158,6 +3185,7 @@
     18,
     18,
     18,
+    17,
     17,
     17,
     17,
@@ -3220,6 +3248,7 @@
     13,
     13,
     13,
+    14,
     14
    ],
    "Kyle S.": [
@@ -3274,6 +3303,7 @@
     3,
     2,
     2,
+    3,
     3,
     3,
     3,
@@ -3334,7 +3364,8 @@
     4,
     5,
     6,
-    6
+    6,
+    4
    ],
    "Sarge M.": [
     9,
@@ -3391,7 +3422,8 @@
     6,
     5,
     6,
-    6
+    6,
+    4
    ],
    "Matt C.": [
     9,
@@ -3448,6 +3480,7 @@
     2,
     1,
     1,
+    1,
     1
    ],
    "Walt S.": [
@@ -3492,6 +3525,7 @@
     18,
     18,
     18,
+    16,
     16,
     16,
     16,
@@ -3562,7 +3596,8 @@
     5,
     4,
     4,
-    4
+    4,
+    6
    ],
    "Lilly V.": [
     9,
@@ -3619,7 +3654,8 @@
     9,
     9,
     9,
-    10
+    10,
+    11
    ],
    "Lucas V.": [
     1,
@@ -3676,7 +3712,8 @@
     7,
     8,
     4,
-    4
+    4,
+    6
    ],
    "Dan V.": [
     1,
@@ -3733,7 +3770,8 @@
     8,
     5,
     6,
-    6
+    6,
+    8
    ],
    "Jack S.": [
     1,
@@ -3790,7 +3828,8 @@
     11,
     12,
     12,
-    12
+    12,
+    9
    ],
    "Rob W.": [
     1,
@@ -3845,6 +3884,7 @@
     1,
     1,
     1,
+    2,
     2,
     2,
     2
@@ -3904,13 +3944,14 @@
     10,
     11,
     11,
-    9
+    9,
+    10
    ]
   }
  },
  "badges": {
-  "from": "2026-12-21",
-  "to": "2026-12-28",
+  "from": "2026-12-22",
+  "to": "2026-12-29",
   "leader": [
    {
     "name": "Matt C.",
@@ -3919,21 +3960,29 @@
   ],
   "hot": [
    {
-    "name": "Tom B.",
-    "value": 10
+    "name": "Sarge M.",
+    "value": 6
+   },
+   {
+    "name": "Lucas V.",
+    "value": 6
+   },
+   {
+    "name": "Dan V.",
+    "value": 6
+   },
+   {
+    "name": "Jack S.",
+    "value": 6
    }
   ],
   "mover": [
    {
-    "name": "Rich K.",
+    "name": "Sarge M.",
     "value": 2
    },
    {
-    "name": "Tom B.",
-    "value": 2
-   },
-   {
-    "name": "Matt C.",
+    "name": "Jack S.",
     "value": 2
    }
   ]
