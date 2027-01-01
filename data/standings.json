@@ -1,7 +1,7 @@
 {
  "title": "College Hoops Salary-Cap Pool",
  "season": "2026-27",
- "checkedAt": "2027-01-01T12:01:04.524Z",
+ "checkedAt": "2027-01-01T18:54:04.541Z",
  "entryFee": 25,
  "pot": {
   "total": 450,
@@ -35,8 +35,8 @@
    "regPts": 101,
    "tourPts": 0,
    "gamesLeft": 104,
-   "projRegPts": 205.7,
-   "projRank": 10,
+   "projRegPts": 205.6,
+   "projRank": 9,
    "regRank": 13,
    "tourRank": 1,
    "regPayout": 0,
@@ -63,8 +63,8 @@
    "regPts": 100,
    "tourPts": 0,
    "gamesLeft": 107,
-   "projRegPts": 207.7,
-   "projRank": 8,
+   "projRegPts": 204.6,
+   "projRank": 10,
    "regRank": 14,
    "tourRank": 1,
    "regPayout": 0,
@@ -91,7 +91,7 @@
    "regPts": 87,
    "tourPts": 0,
    "gamesLeft": 107,
-   "projRegPts": 163.8,
+   "projRegPts": 164.4,
    "projRank": 17,
    "regRank": 17,
    "tourRank": 1,
@@ -149,7 +149,7 @@
    "regPts": 89,
    "tourPts": 0,
    "gamesLeft": 108,
-   "projRegPts": 161.7,
+   "projRegPts": 160,
    "projRank": 18,
    "regRank": 16,
    "tourRank": 1,
@@ -179,7 +179,7 @@
    "regPts": 104,
    "tourPts": 0,
    "gamesLeft": 107,
-   "projRegPts": 187.6,
+   "projRegPts": 189.4,
    "projRank": 14,
    "regRank": 11,
    "tourRank": 1,
@@ -210,7 +210,7 @@
    "regPts": 116,
    "tourPts": 0,
    "gamesLeft": 107,
-   "projRegPts": 255.8,
+   "projRegPts": 254.4,
    "projRank": 1,
    "regRank": 3,
    "tourRank": 1,
@@ -238,8 +238,8 @@
    "regPts": 113,
    "tourPts": 0,
    "gamesLeft": 106,
-   "projRegPts": 191.5,
-   "projRank": 12,
+   "projRegPts": 190.5,
+   "projRank": 13,
    "regRank": 4,
    "tourRank": 1,
    "regPayout": 0,
@@ -267,7 +267,7 @@
    "tourPts": 0,
    "gamesLeft": 107,
    "projRegPts": 215,
-   "projRank": 7,
+   "projRank": 6,
    "regRank": 6,
    "tourRank": 1,
    "regPayout": 0,
@@ -294,7 +294,7 @@
    "regPts": 119,
    "tourPts": 0,
    "gamesLeft": 108,
-   "projRegPts": 217.3,
+   "projRegPts": 215,
    "projRank": 6,
    "regRank": 2,
    "tourRank": 1,
@@ -322,7 +322,7 @@
    "regPts": 87,
    "tourPts": 0,
    "gamesLeft": 105,
-   "projRegPts": 168.6,
+   "projRegPts": 166.6,
    "projRank": 16,
    "regRank": 17,
    "tourRank": 1,
@@ -350,8 +350,8 @@
    "regPts": 113,
    "tourPts": 0,
    "gamesLeft": 105,
-   "projRegPts": 193.3,
-   "projRank": 11,
+   "projRegPts": 191.8,
+   "projRank": 12,
    "regRank": 4,
    "tourRank": 1,
    "regPayout": 0,
@@ -378,8 +378,8 @@
    "regPts": 107,
    "tourPts": 0,
    "gamesLeft": 108,
-   "projRegPts": 206,
-   "projRank": 9,
+   "projRegPts": 206.7,
+   "projRank": 8,
    "regRank": 9,
    "tourRank": 1,
    "regPayout": 0,
@@ -406,7 +406,7 @@
    "regPts": 108,
    "tourPts": 0,
    "gamesLeft": 105,
-   "projRegPts": 231.5,
+   "projRegPts": 230.5,
    "projRank": 4,
    "regRank": 8,
    "tourRank": 1,
@@ -434,7 +434,7 @@
    "regPts": 112,
    "tourPts": 0,
    "gamesLeft": 104,
-   "projRegPts": 235.9,
+   "projRegPts": 234.3,
    "projRank": 3,
    "regRank": 6,
    "tourRank": 1,
@@ -462,8 +462,8 @@
    "regPts": 105,
    "tourPts": 0,
    "gamesLeft": 104,
-   "projRegPts": 191.5,
-   "projRank": 12,
+   "projRegPts": 192,
+   "projRank": 11,
    "regRank": 10,
    "tourRank": 1,
    "regPayout": 0,
@@ -493,7 +493,7 @@
    "regPts": 120,
    "tourPts": 0,
    "gamesLeft": 106,
-   "projRegPts": 242.4,
+   "projRegPts": 241.6,
    "projRank": 2,
    "regRank": 1,
    "tourRank": 1,
@@ -524,7 +524,7 @@
    "regPts": 103,
    "tourPts": 0,
    "gamesLeft": 105,
-   "projRegPts": 218.6,
+   "projRegPts": 218.4,
    "projRank": 5,
    "regRank": 12,
    "tourRank": 1,
@@ -587,9 +587,9 @@
     "home": false
    },
    "gamesLeft": 19,
-   "projW": 29.4,
-   "projL": 2.6,
-   "projPts": 56.2,
+   "projW": 29.3,
+   "projL": 2.7,
+   "projPts": 55.8,
    "owners": 6,
    "ptsPerDollar": 0.49
   },
@@ -615,9 +615,9 @@
     "home": false
    },
    "gamesLeft": 18,
-   "projW": 24.2,
-   "projL": 7.8,
-   "projPts": 40.5,
+   "projW": 23.9,
+   "projL": 8.1,
+   "projPts": 39.7,
    "owners": 3,
    "ptsPerDollar": 0.51
   },
@@ -643,9 +643,9 @@
     "home": false
    },
    "gamesLeft": 18,
-   "projW": 23.7,
-   "projL": 8.3,
-   "projPts": 39,
+   "projW": 23.8,
+   "projL": 8.2,
+   "projPts": 39.3,
    "owners": 2,
    "ptsPerDollar": 0.37
   },
@@ -671,9 +671,9 @@
     "home": false
    },
    "gamesLeft": 18,
-   "projW": 24.9,
-   "projL": 7.1,
-   "projPts": 42.6,
+   "projW": 25.2,
+   "projL": 6.8,
+   "projPts": 43.5,
    "owners": 2,
    "ptsPerDollar": 0.61
   },
@@ -699,9 +699,9 @@
     "home": true
    },
    "gamesLeft": 18,
-   "projW": 26.7,
-   "projL": 5.3,
-   "projPts": 48.2,
+   "projW": 26.9,
+   "projL": 5.1,
+   "projPts": 48.8,
    "owners": 3,
    "ptsPerDollar": 0.78
   },
@@ -727,9 +727,9 @@
     "home": true
    },
    "gamesLeft": 18,
-   "projW": 21.3,
-   "projL": 10.7,
-   "projPts": 32,
+   "projW": 21.2,
+   "projL": 10.8,
+   "projPts": 31.5,
    "owners": 1,
    "ptsPerDollar": 0.59
   },
@@ -785,7 +785,7 @@
    "gamesLeft": 18,
    "projW": 21.2,
    "projL": 10.8,
-   "projPts": 31.7,
+   "projPts": 31.6,
    "owners": 1,
    "ptsPerDollar": 0.57
   },
@@ -811,9 +811,9 @@
     "home": true
    },
    "gamesLeft": 18,
-   "projW": 18.9,
-   "projL": 13.1,
-   "projPts": 24.6,
+   "projW": 18.7,
+   "projL": 13.3,
+   "projPts": 24.1,
    "owners": 1,
    "ptsPerDollar": 0.62
   },
@@ -839,9 +839,9 @@
     "home": false
    },
    "gamesLeft": 18,
-   "projW": 22,
-   "projL": 9,
-   "projPts": 34.9,
+   "projW": 22.3,
+   "projL": 8.7,
+   "projPts": 36,
    "owners": 7,
    "ptsPerDollar": 0.46
   },
@@ -867,9 +867,9 @@
     "home": false
    },
    "gamesLeft": 17,
-   "projW": 23.6,
-   "projL": 8.4,
-   "projPts": 38.7,
+   "projW": 23.2,
+   "projL": 8.8,
+   "projPts": 37.6,
    "owners": 5,
    "ptsPerDollar": 0.88
   },
@@ -923,9 +923,9 @@
     "home": true
    },
    "gamesLeft": 18,
-   "projW": 22.8,
-   "projL": 9.2,
-   "projPts": 36.4,
+   "projW": 23.1,
+   "projL": 8.9,
+   "projPts": 37.2,
    "owners": 3,
    "ptsPerDollar": 0.95
   },
@@ -951,9 +951,9 @@
     "home": false
    },
    "gamesLeft": 18,
-   "projW": 21.9,
-   "projL": 9.1,
-   "projPts": 34.6,
+   "projW": 21.8,
+   "projL": 9.2,
+   "projPts": 34.4,
    "owners": 1,
    "ptsPerDollar": 0.85
   },
@@ -979,9 +979,9 @@
     "home": true
    },
    "gamesLeft": 18,
-   "projW": 24.6,
-   "projL": 7.4,
-   "projPts": 41.8,
+   "projW": 24.4,
+   "projL": 7.6,
+   "projPts": 41.2,
    "owners": 1,
    "ptsPerDollar": 1.1
   },
@@ -1007,9 +1007,9 @@
     "home": true
    },
    "gamesLeft": 18,
-   "projW": 17.2,
-   "projL": 14.8,
-   "projPts": 19.6,
+   "projW": 17.3,
+   "projL": 14.7,
+   "projPts": 19.8,
    "owners": 5,
    "ptsPerDollar": 0.68
   },
@@ -1035,9 +1035,9 @@
     "home": false
    },
    "gamesLeft": 18,
-   "projW": 18,
-   "projL": 14,
-   "projPts": 22,
+   "projW": 17.9,
+   "projL": 14.1,
+   "projPts": 21.8,
    "owners": 1,
    "ptsPerDollar": 0.72
   },
@@ -1063,9 +1063,9 @@
     "home": false
    },
    "gamesLeft": 18,
-   "projW": 26.7,
-   "projL": 5.3,
-   "projPts": 48.1,
+   "projW": 26.4,
+   "projL": 5.6,
+   "projPts": 47.3,
    "owners": 3,
    "ptsPerDollar": 2.55
   },
@@ -1091,9 +1091,9 @@
     "home": false
    },
    "gamesLeft": 18,
-   "projW": 18.8,
-   "projL": 13.2,
-   "projPts": 24.4,
+   "projW": 18.4,
+   "projL": 13.6,
+   "projPts": 23.3,
    "owners": 3,
    "ptsPerDollar": 2.11
   },
@@ -1119,9 +1119,9 @@
     "home": false
    },
    "gamesLeft": 18,
-   "projW": 26,
-   "projL": 6,
-   "projPts": 45.9,
+   "projW": 25.7,
+   "projL": 6.3,
+   "projPts": 45.2,
    "owners": 2,
    "ptsPerDollar": 3.13
   },
@@ -1149,7 +1149,7 @@
    "gamesLeft": 18,
    "projW": 22.1,
    "projL": 9.9,
-   "projPts": 34.4,
+   "projPts": 34.3,
    "owners": 3,
    "ptsPerDollar": 2.71
   },
@@ -1203,9 +1203,9 @@
     "home": true
    },
    "gamesLeft": 18,
-   "projW": 25.7,
-   "projL": 6.3,
-   "projPts": 45.1,
+   "projW": 25.8,
+   "projL": 6.2,
+   "projPts": 45.4,
    "owners": 1,
    "ptsPerDollar": 5
   },
@@ -1231,9 +1231,9 @@
     "home": false
    },
    "gamesLeft": 18,
-   "projW": 17.5,
-   "projL": 14.5,
-   "projPts": 20.4,
+   "projW": 17.6,
+   "projL": 14.4,
+   "projPts": 20.7,
    "owners": 2,
    "ptsPerDollar": 5.33
   },
@@ -1287,9 +1287,9 @@
     "home": true
    },
    "gamesLeft": 18,
-   "projW": 21.5,
-   "projL": 10.5,
-   "projPts": 32.4,
+   "projW": 21.8,
+   "projL": 10.2,
+   "projPts": 33.3,
    "owners": 2,
    "ptsPerDollar": 8.33
   },
@@ -1315,9 +1315,9 @@
     "home": true
    },
    "gamesLeft": 17,
-   "projW": 23.1,
-   "projL": 7.9,
-   "projPts": 38.2,
+   "projW": 22.8,
+   "projL": 8.2,
+   "projPts": 37.4,
    "owners": 3,
    "ptsPerDollar": 8
   },
@@ -1343,9 +1343,9 @@
     "home": true
    },
    "gamesLeft": 17,
-   "projW": 22.5,
-   "projL": 9.5,
-   "projPts": 35.6,
+   "projW": 22,
+   "projL": 10,
+   "projPts": 34.1,
    "owners": 3,
    "ptsPerDollar": 7.5
   },
@@ -1371,9 +1371,9 @@
     "home": false
    },
    "gamesLeft": 18,
-   "projW": 26.9,
-   "projL": 5.1,
-   "projPts": 48.6,
+   "projW": 26.5,
+   "projL": 5.5,
+   "projPts": 47.5,
    "owners": 4,
    "ptsPerDollar": 11
   },
@@ -1399,9 +1399,9 @@
     "home": true
    },
    "gamesLeft": 18,
-   "projW": 16.1,
-   "projL": 15.9,
-   "projPts": 16.4,
+   "projW": 16,
+   "projL": 16,
+   "projPts": 16,
    "owners": 2,
    "ptsPerDollar": 6.5
   },
@@ -1427,9 +1427,9 @@
     "home": true
    },
    "gamesLeft": 17,
-   "projW": 20.4,
-   "projL": 11.6,
-   "projPts": 29.3,
+   "projW": 20.7,
+   "projL": 11.3,
+   "projPts": 30,
    "owners": 1,
    "ptsPerDollar": 9
   },
@@ -1455,9 +1455,9 @@
     "home": true
    },
    "gamesLeft": 18,
-   "projW": 13.5,
-   "projL": 18.5,
-   "projPts": 8.4,
+   "projW": 13.4,
+   "projL": 18.6,
+   "projPts": 8.2,
    "owners": 1,
    "ptsPerDollar": 3.5
   },
@@ -1483,9 +1483,9 @@
     "home": true
    },
    "gamesLeft": 18,
-   "projW": 22.5,
-   "projL": 9.5,
-   "projPts": 35.6,
+   "projW": 22.8,
+   "projL": 9.2,
+   "projPts": 36.3,
    "owners": 1,
    "ptsPerDollar": 12.5
   },
@@ -1511,9 +1511,9 @@
     "home": true
    },
    "gamesLeft": 18,
-   "projW": 26.4,
-   "projL": 5.6,
-   "projPts": 47.3,
+   "projW": 26.5,
+   "projL": 5.5,
+   "projPts": 47.4,
    "owners": 2,
    "ptsPerDollar": 11
   },
@@ -1539,9 +1539,9 @@
     "home": true
    },
    "gamesLeft": 18,
-   "projW": 26.3,
-   "projL": 5.7,
-   "projPts": 47,
+   "projW": 26.2,
+   "projL": 5.8,
+   "projPts": 46.7,
    "owners": 1,
    "ptsPerDollar": 14
   },
@@ -1567,9 +1567,9 @@
     "home": false
    },
    "gamesLeft": 17,
-   "projW": 19.9,
-   "projL": 12.1,
-   "projPts": 27.6,
+   "projW": 19.8,
+   "projL": 12.2,
+   "projPts": 27.4,
    "owners": 1,
    "ptsPerDollar": 9
   },
@@ -1595,9 +1595,9 @@
     "home": false
    },
    "gamesLeft": 18,
-   "projW": 20.6,
-   "projL": 11.4,
-   "projPts": 29.9,
+   "projW": 20.4,
+   "projL": 11.6,
+   "projPts": 29.2,
    "owners": 1,
    "ptsPerDollar": 11
   },
@@ -1623,9 +1623,9 @@
     "home": false
    },
    "gamesLeft": 16,
-   "projW": 22,
-   "projL": 10,
-   "projPts": 34.1,
+   "projW": 22.1,
+   "projL": 9.9,
+   "projPts": 34.4,
    "owners": 1,
    "ptsPerDollar": 8.5
   },
@@ -1653,7 +1653,7 @@
    "gamesLeft": 16,
    "projW": 29.8,
    "projL": 2.2,
-   "projPts": 57.5,
+   "projPts": 57.4,
    "owners": 8,
    "ptsPerDollar": 29
   },
@@ -1679,9 +1679,9 @@
     "home": true
    },
    "gamesLeft": 18,
-   "projW": 24.8,
-   "projL": 6.2,
-   "projPts": 43.5,
+   "projW": 24.9,
+   "projL": 6.1,
+   "projPts": 43.7,
    "owners": 2,
    "ptsPerDollar": 20
   },
@@ -1709,7 +1709,7 @@
    "gamesLeft": 18,
    "projW": 24,
    "projL": 8,
-   "projPts": 39.9,
+   "projPts": 40.1,
    "owners": 2,
    "ptsPerDollar": 19
   },
@@ -1763,9 +1763,9 @@
     "home": false
    },
    "gamesLeft": 17,
-   "projW": 16.2,
-   "projL": 15.8,
-   "projPts": 16.7,
+   "projW": 16.6,
+   "projL": 15.4,
+   "projPts": 17.8,
    "owners": 1,
    "ptsPerDollar": 12
   },
@@ -1791,9 +1791,9 @@
     "home": true
    },
    "gamesLeft": 18,
-   "projW": 14.9,
-   "projL": 17.1,
-   "projPts": 12.7,
+   "projW": 14.6,
+   "projL": 17.4,
+   "projPts": 11.7,
    "owners": 1,
    "ptsPerDollar": 13
   }
