@@ -26,6 +26,8 @@ College basketball salary-cap pool (2026-27, 18 entries × $25). The owner is no
 
 - 6 am wake-up call (Dec 23): GitHub's free schedules ran 5-17 h late from Nov 24 on, so a Cloudflare Worker `cbb-pool-wakeup` (owner's Cloudflare account, crons `0 11 * * *` + `0 12 * * *`, acts only when it is 6 am in America/Chicago, so DST is handled) POSTs GitHub's workflow_dispatch for update.yml. Secret `GH_TOKEN` = owner's fine-grained GitHub key (cbb-pool only, Actions read+write), **expires May 1, 2027**; the owner made it and saved it in Cloudflare (never in chat or the repo). Retries 3x, 60 s apart. Tested Dec 23 (two runs, both published). Cloudflare cron changes take up to ~15 min to start firing. The GitHub crons stay as backup.
 
+- Games to watch (Jan 1): `Tonight.gamesToWatch` in js/tonight.js (tested), drawn by `drawWatch` in app.js above the Tonight filter. Uses the whole scoreboard (`parseGames(..., {all:true})`) + standings. Weights: money 50, upset 40, top-10 30, ranked 20, swing 10, pool-vs-pool 10, owners 2/entry (5+ owners). Max 5, up to 2 reserved for non-pool games (ranked vs ranked or a ranked upset). Section ignores the entry filter.
+
 ## Working rules (owner's standing rules)
 - **Before building anything, give the owner the plan and wait for a go-ahead.**
 - **Whenever images or styles are added or changed, offer three different options to choose from** (with a quick preview/description of each) before building.

@@ -208,4 +208,65 @@ test('badges: 7-day window, ties share, leader = current 1st', () => {
   assert.deepStrictEqual(tie.mover, []); // nobody climbed: no badge
 });
 
+// ---------- Games to watch ----------
+{
+  const T = require('../js/tonight');
+  const side = (name, rank, owners, extra) => Object.assign({ id: name, name, rank: rank || null, score: null, winner: false, home: false, pool: owners ? { name, owners } : null }, extra || {});
+  const game = (id, a, b, extra) => Object.assign({ id, date: '2027-01-05T00:00Z', state: 'pre', period: 0, clock: 0, canceled: false, sides: [a, b] }, extra || {});
+  // 4 entries: A 1st (60), B 2nd (55), C 3rd (50, within 6 of 2nd), D 4th (40, out of the race)
+  const ctx = {
+    paid: 2, window: 6,
+    teamPts: { Duke: 20, Kansas: 10, Tiny: 4, Drop: 3 },
+    entries: [
+      { name: 'A', regRank: 1, regPts: 60, teams: ['Duke', 'Kansas'], dropped: [] },
+      { name: 'B', regRank: 2, regPts: 55, teams: ['Kansas'], dropped: [] },
+      { name: 'C', regRank: 3, regPts: 50, teams: ['Tiny', 'Drop'], dropped: ['Drop'] },
+      { name: 'D', regRank: 4, regPts: 40, teams: ['Duke'], dropped: [] },
+    ],
+  };
+
+  test('watch: money race = paid places plus anyone within 6 points of 2nd', () => {
+    assert.deepStrictEqual([...T.moneyRace(ctx)].sort(), ['A', 'B', 'C']);
+  });
+
+  test('watch: dropped-team swing (a win brings it back, a loss knocks one out)', () => {
+    const C = ctx.entries[2];
+    assert.strictEqual(T.swings(C, 'Drop', ctx), true); // 3 + 2 > 4
+    assert.strictEqual(T.swings(C, 'Tiny', ctx), false); // a loss leaves Tiny at 3, only tying the dropped team
+  });
+
+  test('watch: tags and order (money race first, then ranked clashes)', () => {
+    const many = ['A', 'B', 'D', 'x1', 'x2'];
+    const games = [
+      game('g1', side('Duke', 6, many), side('Mich St', 9)),              // 5 owners, money race, top-10
+      game('g2', side('Tiny', null, ['C']), side('Nobody')),               // money race (C) + swing
+      game('g3', side('Arizona', 3), side('UCLA', 18)),                    // best of the rest: ranked vs ranked
+      game('g4', side('Aaa'), side('Bbb')),                                // nothing
+      game('g5', side('Kansas', null, ['A', 'B']), side('Duke', 6, ['D'])), // pool vs pool + money
+    ];
+    const w = T.gamesToWatch(games, ctx);
+    assert.deepStrictEqual(w.map((x) => x.game.id), ['g1', 'g5', 'g2', 'g3']);
+    const k = (id) => w.find((x) => x.game.id === id).tags.map((t) => t.k);
+    assert.deepStrictEqual(k('g1'), ['money', 'top10', 'owners']);
+    assert(k('g5').includes('pvp'));
+    assert.deepStrictEqual(k('g3'), ['ranked']);
+  });
+
+  test('watch: at most 2 games without a pool team; canceled games skipped', () => {
+    const games = [1, 2, 3].map((i) => game('r' + i, side('R' + i, i), side('S' + i, i + 10)));
+    games.push(game('c', side('Duke', 1, ['A']), side('X', 2), { canceled: true }));
+    assert.deepStrictEqual(T.gamesToWatch(games, ctx).map((x) => x.game.id), ['r1', 'r2']);
+  });
+
+  test('watch: upset alerts (ranked team trailing in 2nd half, close finish, final upset)', () => {
+    const live = (a, b, period, clock) => game('u', a, b, { state: 'in', period, clock });
+    const tag = (g) => (T.gamesToWatch([g], ctx)[0] || { tags: [] }).tags.map((t) => t.text);
+    assert.deepStrictEqual(tag(live(side('Duke', 4, null, { score: 40 }), side('Tiny2', null, null, { score: 45 }), 2, 900)), ['Upset alert · #4 Duke trailing']);
+    assert.deepStrictEqual(tag(live(side('Duke', 4, null, { score: 40 }), side('Tiny2', null, null, { score: 45 }), 1, 100)), []); // first half: not yet
+    assert.deepStrictEqual(tag(live(side('Aaa', null, ['D'], { score: 60 }), side('Bbb', null, null, { score: 57 }), 2, 240)), ['Close finish']);
+    const fin = game('f', side('Duke', 4, null, { score: 60 }), side('Tiny2', null, null, { score: 66, winner: true }), { state: 'post' });
+    assert.deepStrictEqual(tag(fin), ['Upset · #4 Duke lost']);
+  });
+}
+
 console.log(`\n${passed} checks passed.`);

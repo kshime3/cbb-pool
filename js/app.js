@@ -336,7 +336,7 @@
   }
 
   // ---------- Tonight tab ----------
-  const NIGHT = { day: 0, games: null, error: null, loading: false, open: null, timer: null, loadedFor: null };
+  const NIGHT = { day: 0, games: null, all: null, watch: [], error: null, loading: false, open: null, wopen: null, timer: null, loadedFor: null };
   const DAY_LABELS = { '-1': 'Yesterday', 0: 'Today', 1: 'Tomorrow' };
   function poolTeamsById() {
     const owners = {};
@@ -355,14 +355,18 @@
     NIGHT.loading = true; drawTonight();
     fetch(Tonight.scoreboardUrl(ymd), { cache: 'no-store' })
       .then((r) => { if (!r.ok) throw new Error('ESPN ' + r.status); return r.json(); })
-      .then((json) => { NIGHT.games = Tonight.parseGames(json, poolTeamsById()); NIGHT.error = null; NIGHT.loadedFor = ymd; })
-      .catch((err) => { NIGHT.error = err.message; if (NIGHT.loadedFor !== ymd) NIGHT.games = null; })
+      .then((json) => {
+        NIGHT.all = Tonight.parseGames(json, poolTeamsById(), { all: true });
+        NIGHT.games = NIGHT.all.filter((g) => g.sides.some((s) => s.pool));
+        NIGHT.error = null; NIGHT.loadedFor = ymd;
+      })
+      .catch((err) => { NIGHT.error = err.message; if (NIGHT.loadedFor !== ymd) { NIGHT.games = null; NIGHT.all = null; } })
       .finally(() => { NIGHT.loading = false; drawTonight(); scheduleTonight(); });
   }
   // Re-check every 60 s while a game is live, the tab is showing and the phone screen is on.
   function scheduleTonight() {
     clearTimeout(NIGHT.timer);
-    const live = NIGHT.games && NIGHT.games.some((g) => g.state === 'in');
+    const live = (NIGHT.games && NIGHT.games.some((g) => g.state === 'in')) || NIGHT.watch.some((x) => x.game.state === 'in');
     if (live && NIGHT.day === 0 && !$('tab-tonight').hidden) {
       NIGHT.timer = setTimeout(() => { if (document.visibilityState === 'visible') loadTonight(true); else scheduleTonight(); }, 60000);
     }
@@ -373,6 +377,44 @@
     return D.teams.filter((t) => t.next && Tonight.easternDate(0, new Date(t.next.date).getTime()) === ymd)
       .sort((a, b) => String(a.next.date).localeCompare(String(b.next.date)));
   }
+  // ---------- Games to watch (owner's pick: "Game of the night" look, Jan 1) ----------
+  function drawWatch(tipTime) {
+    const box = $('night-watch');
+    if (!NIGHT.all) { NIGHT.watch = []; box.hidden = true; return; }
+    const ctx = {
+      paid: D.pot.regular.length, window: 6,
+      teamPts: Object.fromEntries(D.teams.map((t) => [t.name, t.regPts])),
+      entries: D.entries.map((e) => ({ name: e.name, teams: e.teams, dropped: e.dropped, regPts: e.regPts, regRank: e.regRank })),
+    };
+    NIGHT.watch = Tonight.gamesToWatch(NIGHT.all, ctx, 5, 2);
+    if (!NIGHT.watch.length) { box.hidden = true; box.innerHTML = ''; return; }
+    const status = (g) => (g.state === 'pre' ? tipTime(g.date) : g.state === 'in' ? `<span class="dot"></span>LIVE · ${esc(g.detail)}` : esc(g.detail.toUpperCase() || 'FINAL'));
+    const chips = (tags) => tags.map((t) => `<span class="w-chip w-${t.k}"><span aria-hidden="true">${t.icon}</span> ${esc(t.text)}</span>`).join('');
+    const team = (s) => `${s.rank ? `<span class="w-rank">${s.rank}</span>` : ''}${esc(s.name)}`;
+    const owners = (g) => (NIGHT.wopen === g.id && g.sides.some((s) => s.pool) ? `<div class="g-owners">${g.sides.filter((s) => s.pool).map((s) => `<div class="owners-head">${esc(s.name)} · owned by ${s.pool.owners.length}</div>
+        <div class="owners">${s.pool.owners.map((n) => `<button type="button" class="owner" data-entry="${esc(n)}">${esc(n)}</button>`).join('') || '<span class="muted">Nobody</span>'}</div>`).join('')}
+        <div class="owners-hint">Tap a name to see that roster.</div></div>` : '');
+    const [hero, ...rest] = NIGHT.watch;
+    const hg = hero.game;
+    const heroHtml = `<div class="watch-hero${hg.state === 'in' ? ' is-live' : ''}" data-wgame="${hg.id}" role="button" tabindex="0" aria-expanded="${NIGHT.wopen === hg.id}">
+        <div class="wh-banner">★ GAME OF THE ${NIGHT.day === 0 ? 'NIGHT' : 'DAY'} ★</div>
+        <div class="g-top"><span class="g-status">${status(hg)}</span><span class="g-tv">${esc(hg.tv)}</span></div>
+        ${hg.sides.map((s) => `<div class="g-team${hg.state === 'post' && s.winner ? ' win' : ''}"><span class="g-rank">${s.rank || ''}</span><span class="g-name">${esc(s.name)}</span>${s.pool && s.pool.owners.length ? `<span class="g-own">${s.pool.owners.length} own</span>` : '<span></span>'}<span class="w-score">${hg.state === 'pre' || s.score === null ? '' : s.score}</span></div>`).join('')}
+        <div class="w-chips">${chips(hero.tags)}</div>${owners(hg)}
+      </div>`;
+    const rowHtml = rest.map((x) => {
+      const g = x.game, [a, b] = g.sides;
+      const score = g.state === 'pre' || a.score === null ? '' : `<span class="wr-score">${a.score}–${b.score}</span>`;
+      return `<div class="watch-row${g.state === 'in' ? ' is-live' : ''}" data-wgame="${g.id}" role="button" tabindex="0" aria-expanded="${NIGHT.wopen === g.id}">
+          <div class="wr-top"><span class="wr-when">${status(g)}</span>${score}</div>
+          <div class="wr-match">${team(a)} <span class="wr-vs">${b.home ? 'at' : 'vs'}</span> ${team(b)}${x.pool ? '' : ' <span class="wr-rest">Best of the rest</span>'}</div>
+          <div class="w-chips">${chips(x.tags)}</div>${owners(g)}
+        </div>`;
+    }).join('');
+    box.innerHTML = `<h3 class="watch-title">Games to watch</h3>${heroHtml}${rowHtml}`;
+    box.hidden = false;
+  }
+
   function drawTonight() {
     if (!D) return;
     $('night-days').innerHTML = [-1, 0, 1].map((d) => `<button type="button" data-day="${d}" aria-pressed="${d === NIGHT.day}">${DAY_LABELS[d]}</button>`).join('');
@@ -381,8 +423,9 @@
     const fsel = $('night-filter');
     fsel.innerHTML = `<option value="">All pool teams</option>` + D.entries.map((e) => e.name).sort().map((n) => `<option${n === filter ? ' selected' : ''}>${esc(n)}</option>`).join('');
     const box = $('night-games');
-    if (NIGHT.loading && !NIGHT.games) { box.innerHTML = '<p class="night-msg">Loading games…</p>'; $('night-summary').textContent = ''; return; }
     const tipTime = (iso) => new Date(iso).toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' });
+    drawWatch(tipTime);
+    if (NIGHT.loading && !NIGHT.games) { box.innerHTML = '<p class="night-msg">Loading games…</p>'; $('night-summary').textContent = ''; return; }
     if (!NIGHT.games) {
       const fb = fallbackGames().filter((t) => !entry || entry.teams.includes(t.name));
       $('night-summary').textContent = '';
@@ -435,7 +478,7 @@
     $('night-days').onclick = (e) => {
       const b = e.target.closest('button[data-day]');
       if (!b) return;
-      NIGHT.day = Number(b.dataset.day); NIGHT.games = null; NIGHT.open = null; NIGHT.loadedFor = null;
+      NIGHT.day = Number(b.dataset.day); NIGHT.games = null; NIGHT.all = null; NIGHT.watch = []; NIGHT.open = null; NIGHT.wopen = null; NIGHT.loadedFor = null;
       loadTonight(true);
     };
     $('night-filter').onchange = (e) => {
@@ -451,6 +494,16 @@
       drawTonight();
     };
     $('night-games').onclick = toggle;
+    const wtoggle = (e) => {
+      const chip = e.target.closest('[data-entry]');
+      if (chip) { select(chip.dataset.entry); showTab('roster'); return; }
+      const card = e.target.closest('[data-wgame]');
+      if (!card) return;
+      NIGHT.wopen = NIGHT.wopen === card.dataset.wgame ? null : card.dataset.wgame;
+      drawTonight();
+    };
+    $('night-watch').onclick = wtoggle;
+    $('night-watch').onkeydown = (e) => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('[data-wgame]')) { e.preventDefault(); wtoggle(e); } };
     $('night-games').onkeydown = (e) => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('[data-game]')) { e.preventDefault(); toggle(e); } };
     document.addEventListener('visibilitychange', () => {
       if (document.visibilityState === 'visible' && !$('tab-tonight').hidden && NIGHT.day === 0) loadTonight(true);

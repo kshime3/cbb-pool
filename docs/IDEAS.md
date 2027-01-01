@@ -9,6 +9,9 @@
 ## Done (Nov 29)
 - **Motion**: Cascade tab changes (0.7 s) with a gliding gold tab highlight, and Gold airport-style flaps on the scoreboard, This week board, chart points (flip from the previous game day) and Tonight's live scores. Preview page removed.
 
+## Done (Jan 1)
+- **Games to watch** on the Tonight tab ("Game of the night" look): up to 5 games tagged by pool impact (👥 5+ owners, 💰 money race = paid places or within 6 pts of the last paid place, ⚔️ pool vs pool, 🔄 best-5 swing) and good-game reasons (🔥 ranked vs ranked / top-10 clash, 🚨 upset alert live or final). Up to 2 spots kept for "Best of the rest" (no pool team).
+
 ## Parked for later
 - **Team logos**: ESPN team data includes logo URLs; show them on Roster, Teams, Tourney and owner chips.
 - **Head-to-head compare**: pick two entries; shared vs different teams, current and projected points, the games that decide it.
