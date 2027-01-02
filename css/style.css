@@ -426,3 +426,11 @@ html, body { overflow-x: clip; }
 .watch-hero .w-rank { color: #8fa0cc; }
 .wr-rest { font: 800 9px Inter, sans-serif; letter-spacing: .8px; text-transform: uppercase; color: #fff; background: var(--blue); border-radius: 999px; padding: 2px 6px; vertical-align: 3px; }
 .watch-hero:focus-visible, .watch-row:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+/* Games to watch rows: two-line mini scoreboard once a game starts (owner's pick, Jan 2) */
+.wr-board { margin-top: 2px; }
+.wr-line { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font: 400 21px/1.2 "Bebas Neue", sans-serif; letter-spacing: 1px; color: var(--muted); }
+.wr-line .wr-pts { font-size: 24px; min-width: 2.2ch; text-align: right; font-variant-numeric: tabular-nums; }
+.wr-line.lead { color: var(--ink); }
+.wr-line.lead .wr-team, .wr-line.lead .wr-pts { text-shadow: .5px 0 0 currentColor, -.5px 0 0 currentColor; }
+.wr-line.lead .wr-pts { color: var(--ink); }

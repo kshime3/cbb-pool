@@ -404,10 +404,16 @@
       </div>`;
     const rowHtml = rest.map((x) => {
       const g = x.game, [a, b] = g.sides;
-      const score = g.state === 'pre' || a.score === null ? '' : `<span class="wr-score">${a.score}–${b.score}</span>`;
+      const rest = x.pool ? '' : ' <span class="wr-rest">Best of the rest</span>';
+      const scored = g.state !== 'pre' && a.score !== null && b.score !== null;
+      // Started or finished: a two-line mini scoreboard, each score beside its team, leader bold (owner's pick, Jan 2).
+      const lead = (s, o) => (g.state === 'post' ? s.winner : s.score > o.score);
+      const match = scored
+        ? `<div class="wr-board">${[[a, b], [b, a]].map(([s, o], i) => `<div class="wr-line${lead(s, o) ? ' lead' : ''}"><span class="wr-team">${team(s)}${i === 0 ? rest : ''}</span><span class="wr-pts">${s.score}</span></div>`).join('')}</div>`
+        : `<div class="wr-match">${team(a)} <span class="wr-vs">${b.home ? 'at' : 'vs'}</span> ${team(b)}${rest}</div>`;
       return `<div class="watch-row${g.state === 'in' ? ' is-live' : ''}" data-wgame="${g.id}" role="button" tabindex="0" aria-expanded="${NIGHT.wopen === g.id}">
-          <div class="wr-top"><span class="wr-when">${status(g)}</span>${score}</div>
-          <div class="wr-match">${team(a)} <span class="wr-vs">${b.home ? 'at' : 'vs'}</span> ${team(b)}${x.pool ? '' : ' <span class="wr-rest">Best of the rest</span>'}</div>
+          <div class="wr-top"><span class="wr-when">${status(g)}</span></div>
+          ${match}
           <div class="w-chips">${chips(x.tags)}</div>${owners(g)}
         </div>`;
     }).join('');
